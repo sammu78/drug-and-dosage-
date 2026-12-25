@@ -1,0 +1,640 @@
+{
+  "disclaimer": "HISTORICAL RESEARCH ANALYSIS ONLY: These statistics reflect observed inpatient prescription orders in MIMIC-IV Demo v2.2. Correlation does not imply causation, and historical patterns do not represent treatment recommendations.",
+  "data_quality": {
+    "total_prescription_records": 18087,
+    "unique_drug_names": 626,
+    "unique_admissions_with_rx": 250,
+    "missing_drug_count": 0,
+    "missing_dose_val_count": 9,
+    "non_numeric_dose_count": 1001,
+    "missing_dose_unit_count": 9,
+    "missing_route_count": 6,
+    "missing_stoptime_count": 14,
+    "valid_duration_records": 17320,
+    "median_prescription_duration_hours": 30.0
+  },
+  "top_medications": [
+    {
+      "drug": "Insulin",
+      "order_count": 915,
+      "unique_admissions": 130,
+      "unique_patients": 64,
+      "share_pct": 5.06
+    },
+    {
+      "drug": "0.9% Sodium Chloride",
+      "order_count": 810,
+      "unique_admissions": 149,
+      "unique_patients": 94,
+      "share_pct": 4.48
+    },
+    {
+      "drug": "Potassium Chloride",
+      "order_count": 610,
+      "unique_admissions": 133,
+      "unique_patients": 82,
+      "share_pct": 3.37
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "order_count": 585,
+      "unique_admissions": 242,
+      "unique_patients": 98,
+      "share_pct": 3.23
+    },
+    {
+      "drug": "Furosemide",
+      "order_count": 510,
+      "unique_admissions": 103,
+      "unique_patients": 54,
+      "share_pct": 2.82
+    },
+    {
+      "drug": "5% Dextrose",
+      "order_count": 492,
+      "unique_admissions": 120,
+      "unique_patients": 78,
+      "share_pct": 2.72
+    },
+    {
+      "drug": "Bag",
+      "order_count": 454,
+      "unique_admissions": 141,
+      "unique_patients": 82,
+      "share_pct": 2.51
+    },
+    {
+      "drug": "Magnesium Sulfate",
+      "order_count": 402,
+      "unique_admissions": 138,
+      "unique_patients": 82,
+      "share_pct": 2.22
+    },
+    {
+      "drug": "Metoprolol Tartrate",
+      "order_count": 371,
+      "unique_admissions": 88,
+      "unique_patients": 54,
+      "share_pct": 2.05
+    },
+    {
+      "drug": "Acetaminophen",
+      "order_count": 344,
+      "unique_admissions": 176,
+      "unique_patients": 82,
+      "share_pct": 1.9
+    },
+    {
+      "drug": "HYDROmorphone (Dilaudid)",
+      "order_count": 326,
+      "unique_admissions": 79,
+      "unique_patients": 44,
+      "share_pct": 1.8
+    },
+    {
+      "drug": "Iso-Osmotic Dextrose",
+      "order_count": 313,
+      "unique_admissions": 99,
+      "unique_patients": 62,
+      "share_pct": 1.73
+    },
+    {
+      "drug": "Sodium Chloride 0.9%",
+      "order_count": 296,
+      "unique_admissions": 91,
+      "unique_patients": 47,
+      "share_pct": 1.64
+    },
+    {
+      "drug": "Heparin",
+      "order_count": 287,
+      "unique_admissions": 173,
+      "unique_patients": 85,
+      "share_pct": 1.59
+    },
+    {
+      "drug": "Vancomycin",
+      "order_count": 271,
+      "unique_admissions": 81,
+      "unique_patients": 50,
+      "share_pct": 1.5
+    },
+    {
+      "drug": "Calcium Gluconate",
+      "order_count": 271,
+      "unique_admissions": 90,
+      "unique_patients": 72,
+      "share_pct": 1.5
+    },
+    {
+      "drug": "Docusate Sodium",
+      "order_count": 250,
+      "unique_admissions": 155,
+      "unique_patients": 77,
+      "share_pct": 1.38
+    },
+    {
+      "drug": "Senna",
+      "order_count": 217,
+      "unique_admissions": 148,
+      "unique_patients": 76,
+      "share_pct": 1.2
+    },
+    {
+      "drug": "Lactated Ringers",
+      "order_count": 207,
+      "unique_admissions": 81,
+      "unique_patients": 56,
+      "share_pct": 1.14
+    },
+    {
+      "drug": "0.9% Sodium Chloride (Mini Bag Plus)",
+      "order_count": 202,
+      "unique_admissions": 73,
+      "unique_patients": 43,
+      "share_pct": 1.12
+    }
+  ],
+  "dosage_distributions": [
+    {
+      "drug": "Insulin",
+      "unit": "UNIT",
+      "valid_numeric_orders": 497,
+      "min_dose": 2.0,
+      "p25_dose": 10.0,
+      "median_dose": 20.0,
+      "mean_dose": 28.57,
+      "p75_dose": 40.0,
+      "max_dose": 135.0
+    },
+    {
+      "drug": "0.9% Sodium Chloride",
+      "unit": "mL",
+      "valid_numeric_orders": 581,
+      "min_dose": 50.0,
+      "p25_dose": 100.0,
+      "median_dose": 250.0,
+      "mean_dose": 369.24,
+      "p75_dose": 500.0,
+      "max_dose": 1000.0
+    },
+    {
+      "drug": "Potassium Chloride",
+      "unit": "mEq",
+      "valid_numeric_orders": 604,
+      "min_dose": 10.0,
+      "p25_dose": 20.0,
+      "median_dose": 40.0,
+      "mean_dose": 40.56,
+      "p75_dose": 60.0,
+      "max_dose": 80.0
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "unit": "mL",
+      "valid_numeric_orders": 514,
+      "min_dose": 2.0,
+      "p25_dose": 3.0,
+      "median_dose": 3.0,
+      "mean_dose": 6.18,
+      "p75_dose": 10.0,
+      "max_dose": 20.0
+    },
+    {
+      "drug": "Furosemide",
+      "unit": "mg",
+      "valid_numeric_orders": 510,
+      "min_dose": 5.0,
+      "p25_dose": 20.0,
+      "median_dose": 40.0,
+      "mean_dose": 59.01,
+      "p75_dose": 60.0,
+      "max_dose": 250.0
+    },
+    {
+      "drug": "5% Dextrose",
+      "unit": "mL",
+      "valid_numeric_orders": 492,
+      "min_dose": 25.0,
+      "p25_dose": 100.0,
+      "median_dose": 250.0,
+      "mean_dose": 267.49,
+      "p75_dose": 250.0,
+      "max_dose": 1000.0
+    },
+    {
+      "drug": "Bag",
+      "unit": "BAG",
+      "valid_numeric_orders": 327,
+      "min_dose": 1.0,
+      "p25_dose": 1.0,
+      "median_dose": 1.0,
+      "mean_dose": 1.37,
+      "p75_dose": 2.0,
+      "max_dose": 2.0
+    },
+    {
+      "drug": "Magnesium Sulfate",
+      "unit": "gm",
+      "valid_numeric_orders": 396,
+      "min_dose": 2.0,
+      "p25_dose": 2.0,
+      "median_dose": 2.0,
+      "mean_dose": 2.74,
+      "p75_dose": 4.0,
+      "max_dose": 4.0
+    },
+    {
+      "drug": "Metoprolol Tartrate",
+      "unit": "mg",
+      "valid_numeric_orders": 363,
+      "min_dose": 2.5,
+      "p25_dose": 5.62,
+      "median_dose": 12.5,
+      "mean_dose": 19.87,
+      "p75_dose": 25.0,
+      "max_dose": 100.0
+    },
+    {
+      "drug": "Acetaminophen",
+      "unit": "mg",
+      "valid_numeric_orders": 279,
+      "min_dose": 325.0,
+      "p25_dose": 650.0,
+      "median_dose": 650.0,
+      "mean_dose": 713.35,
+      "p75_dose": 650.0,
+      "max_dose": 1000.0
+    },
+    {
+      "drug": "HYDROmorphone (Dilaudid)",
+      "unit": "mg",
+      "valid_numeric_orders": 199,
+      "min_dose": 0.06,
+      "p25_dose": 0.25,
+      "median_dose": 0.5,
+      "mean_dose": 4.98,
+      "p75_dose": 4.0,
+      "max_dose": 20.0
+    },
+    {
+      "drug": "Iso-Osmotic Dextrose",
+      "unit": "mL",
+      "valid_numeric_orders": 313,
+      "min_dose": 50.0,
+      "p25_dose": 100.0,
+      "median_dose": 200.0,
+      "mean_dose": 146.49,
+      "p75_dose": 200.0,
+      "max_dose": 200.0
+    }
+  ],
+  "route_distributions": [
+    {
+      "route": "IV",
+      "count": 8219,
+      "share_pct": 45.44
+    },
+    {
+      "route": "PO/NG",
+      "count": 3841,
+      "share_pct": 21.24
+    },
+    {
+      "route": "PO",
+      "count": 2191,
+      "share_pct": 12.11
+    },
+    {
+      "route": "SC",
+      "count": 1249,
+      "share_pct": 6.91
+    },
+    {
+      "route": "IV DRIP",
+      "count": 1026,
+      "share_pct": 5.67
+    },
+    {
+      "route": "IM",
+      "count": 370,
+      "share_pct": 2.05
+    },
+    {
+      "route": "IH",
+      "count": 194,
+      "share_pct": 1.07
+    },
+    {
+      "route": "TP",
+      "count": 157,
+      "share_pct": 0.87
+    },
+    {
+      "route": "PR",
+      "count": 152,
+      "share_pct": 0.84
+    },
+    {
+      "route": "ORAL",
+      "count": 77,
+      "share_pct": 0.43
+    },
+    {
+      "route": "TD",
+      "count": 72,
+      "share_pct": 0.4
+    },
+    {
+      "route": "IVPCA",
+      "count": 69,
+      "share_pct": 0.38
+    }
+  ],
+  "frequency_distributions": [
+    {
+      "doses_per_24_hrs": 1.0,
+      "count": 6523
+    },
+    {
+      "doses_per_24_hrs": 2.0,
+      "count": 1776
+    },
+    {
+      "doses_per_24_hrs": 3.0,
+      "count": 1365
+    },
+    {
+      "doses_per_24_hrs": 0.0,
+      "count": 541
+    },
+    {
+      "doses_per_24_hrs": 4.0,
+      "count": 420
+    },
+    {
+      "doses_per_24_hrs": 6.0,
+      "count": 57
+    },
+    {
+      "doses_per_24_hrs": 8.0,
+      "count": 13
+    },
+    {
+      "doses_per_24_hrs": 12.0,
+      "count": 8
+    }
+  ],
+  "medications_by_diagnosis_group": {
+    "Hypertension": [
+      {
+        "drug": "0.9% Sodium Chloride",
+        "order_count": 419,
+        "unique_admissions": 73
+      },
+      {
+        "drug": "Insulin",
+        "order_count": 346,
+        "unique_admissions": 64
+      },
+      {
+        "drug": "Potassium Chloride",
+        "order_count": 296,
+        "unique_admissions": 67
+      },
+      {
+        "drug": "Sodium Chloride 0.9%  Flush",
+        "order_count": 275,
+        "unique_admissions": 112
+      },
+      {
+        "drug": "Bag",
+        "order_count": 252,
+        "unique_admissions": 75
+      },
+      {
+        "drug": "Magnesium Sulfate",
+        "order_count": 226,
+        "unique_admissions": 74
+      },
+      {
+        "drug": "5% Dextrose",
+        "order_count": 214,
+        "unique_admissions": 56
+      },
+      {
+        "drug": "Furosemide",
+        "order_count": 182,
+        "unique_admissions": 45
+      }
+    ],
+    "Type 2 Diabetes": [
+      {
+        "drug": "Insulin",
+        "order_count": 452,
+        "unique_admissions": 48
+      },
+      {
+        "drug": "0.9% Sodium Chloride",
+        "order_count": 162,
+        "unique_admissions": 26
+      },
+      {
+        "drug": "Furosemide",
+        "order_count": 149,
+        "unique_admissions": 28
+      },
+      {
+        "drug": "Sodium Chloride 0.9%  Flush",
+        "order_count": 131,
+        "unique_admissions": 51
+      },
+      {
+        "drug": "Metoprolol Tartrate",
+        "order_count": 106,
+        "unique_admissions": 26
+      },
+      {
+        "drug": "Potassium Chloride",
+        "order_count": 102,
+        "unique_admissions": 21
+      },
+      {
+        "drug": "Sodium Chloride 0.9%",
+        "order_count": 101,
+        "unique_admissions": 32
+      },
+      {
+        "drug": "Bag",
+        "order_count": 94,
+        "unique_admissions": 29
+      }
+    ],
+    "Heart Failure": [
+      {
+        "drug": "Insulin",
+        "order_count": 408,
+        "unique_admissions": 43
+      },
+      {
+        "drug": "Furosemide",
+        "order_count": 308,
+        "unique_admissions": 42
+      },
+      {
+        "drug": "Potassium Chloride",
+        "order_count": 239,
+        "unique_admissions": 38
+      },
+      {
+        "drug": "0.9% Sodium Chloride",
+        "order_count": 214,
+        "unique_admissions": 33
+      },
+      {
+        "drug": "5% Dextrose",
+        "order_count": 180,
+        "unique_admissions": 32
+      },
+      {
+        "drug": "Sodium Chloride 0.9%  Flush",
+        "order_count": 177,
+        "unique_admissions": 59
+      },
+      {
+        "drug": "Metoprolol Tartrate",
+        "order_count": 146,
+        "unique_admissions": 33
+      },
+      {
+        "drug": "Bag",
+        "order_count": 131,
+        "unique_admissions": 35
+      }
+    ],
+    "Kidney Disease / CKD": [
+      {
+        "drug": "Insulin",
+        "order_count": 605,
+        "unique_admissions": 64
+      },
+      {
+        "drug": "0.9% Sodium Chloride",
+        "order_count": 371,
+        "unique_admissions": 59
+      },
+      {
+        "drug": "Furosemide",
+        "order_count": 319,
+        "unique_admissions": 48
+      },
+      {
+        "drug": "5% Dextrose",
+        "order_count": 279,
+        "unique_admissions": 47
+      },
+      {
+        "drug": "Sodium Chloride 0.9%  Flush",
+        "order_count": 275,
+        "unique_admissions": 95
+      },
+      {
+        "drug": "Potassium Chloride",
+        "order_count": 251,
+        "unique_admissions": 53
+      },
+      {
+        "drug": "Sodium Chloride 0.9%",
+        "order_count": 208,
+        "unique_admissions": 57
+      },
+      {
+        "drug": "Bag",
+        "order_count": 206,
+        "unique_admissions": 56
+      }
+    ],
+    "Sepsis / Infection": [
+      {
+        "drug": "Insulin",
+        "order_count": 423,
+        "unique_admissions": 44
+      },
+      {
+        "drug": "0.9% Sodium Chloride",
+        "order_count": 421,
+        "unique_admissions": 58
+      },
+      {
+        "drug": "Potassium Chloride",
+        "order_count": 252,
+        "unique_admissions": 48
+      },
+      {
+        "drug": "5% Dextrose",
+        "order_count": 244,
+        "unique_admissions": 44
+      },
+      {
+        "drug": "Sodium Chloride 0.9%  Flush",
+        "order_count": 224,
+        "unique_admissions": 71
+      },
+      {
+        "drug": "Bag",
+        "order_count": 211,
+        "unique_admissions": 55
+      },
+      {
+        "drug": "Furosemide",
+        "order_count": 207,
+        "unique_admissions": 32
+      },
+      {
+        "drug": "Iso-Osmotic Dextrose",
+        "order_count": 202,
+        "unique_admissions": 46
+      }
+    ]
+  },
+  "outcome_associations": {
+    "by_prolonged_los": [
+      {
+        "group": "LOS < 7 Days",
+        "admissions": 183,
+        "median_unique_drugs": 23.0,
+        "median_total_orders": 31.0,
+        "median_iv_orders": 10.0
+      },
+      {
+        "group": "LOS >= 7 Days",
+        "admissions": 92,
+        "median_unique_drugs": 45.0,
+        "median_total_orders": 105.5,
+        "median_iv_orders": 52.0
+      }
+    ],
+    "by_icu_stay": [
+      {
+        "group": "No ICU Stay",
+        "admissions": 147,
+        "median_unique_drugs": 21.0,
+        "median_total_orders": 28.0,
+        "median_iv_orders": 8.0
+      },
+      {
+        "group": "ICU Stay",
+        "admissions": 128,
+        "median_unique_drugs": 40.0,
+        "median_total_orders": 87.5,
+        "median_iv_orders": 40.0
+      }
+    ],
+    "correlation_unique_drugs_vs_los_days": 0.713
+  },
+  "generated_charts": [
+    "med_top_drugs.png",
+    "med_routes.png",
+    "med_outcome_associations.png"
+  ]
+}

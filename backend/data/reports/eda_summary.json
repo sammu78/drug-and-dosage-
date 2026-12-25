@@ -1,0 +1,408 @@
+{
+  "cohort_counts": {
+    "unique_patients": 100,
+    "total_admissions": 275,
+    "prolonged_los_count": 92,
+    "non_prolonged_los_count": 183,
+    "icu_admission_count": 128,
+    "non_icu_admission_count": 147,
+    "hospital_mortality_count": 15
+  },
+  "demographics": {
+    "age_min": 21,
+    "age_max": 91,
+    "age_mean": 61.0,
+    "age_median": 60.0,
+    "gender_distribution": {
+      "M": 142,
+      "F": 133
+    },
+    "age_histogram": [
+      {
+        "range": "21.0-29.8",
+        "count": 10
+      },
+      {
+        "range": "29.8-38.5",
+        "count": 5
+      },
+      {
+        "range": "38.5-47.2",
+        "count": 29
+      },
+      {
+        "range": "47.2-56.0",
+        "count": 54
+      },
+      {
+        "range": "56.0-64.8",
+        "count": 73
+      },
+      {
+        "range": "64.8-73.5",
+        "count": 47
+      },
+      {
+        "range": "73.5-82.2",
+        "count": 35
+      },
+      {
+        "range": "82.2-91.0",
+        "count": 22
+      }
+    ]
+  },
+  "admissions": {
+    "admission_type_counts": {
+      "EW EMER.": 104,
+      "OBSERVATION ADMIT": 45,
+      "URGENT": 38,
+      "EU OBSERVATION": 30,
+      "SURGICAL SAME DAY ADMISSION": 18,
+      "DIRECT EMER.": 15,
+      "ELECTIVE": 13,
+      "DIRECT OBSERVATION": 7,
+      "AMBULATORY OBSERVATION": 5
+    },
+    "insurance_counts": {
+      "Other": 149,
+      "Medicare": 104,
+      "Medicaid": 22
+    },
+    "los_days_median": 4.85,
+    "los_days_mean": 6.88,
+    "los_histogram": [
+      {
+        "range": "0.0-3.0",
+        "count": 88
+      },
+      {
+        "range": "3.0-6.0",
+        "count": 80
+      },
+      {
+        "range": "6.0-9.0",
+        "count": 42
+      },
+      {
+        "range": "9.0-12.0",
+        "count": 24
+      },
+      {
+        "range": "12.0-15.0",
+        "count": 15
+      },
+      {
+        "range": "15.0-18.0",
+        "count": 8
+      },
+      {
+        "range": "18.0-21.0",
+        "count": 1
+      },
+      {
+        "range": "21.0-24.0",
+        "count": 7
+      },
+      {
+        "range": "24.0-27.0",
+        "count": 3
+      },
+      {
+        "range": "27.0-30.0",
+        "count": 7
+      }
+    ]
+  },
+  "top_diagnoses": [
+    {
+      "diagnosis": "Unspecified essential hypertension",
+      "count": 68
+    },
+    {
+      "diagnosis": "Hyperlipidemia, unspecified",
+      "count": 57
+    },
+    {
+      "diagnosis": "Acute kidney failure, unspecified",
+      "count": 56
+    },
+    {
+      "diagnosis": "Other and unspecified hyperlipidemia",
+      "count": 55
+    },
+    {
+      "diagnosis": "Hypothyroidism, unspecified",
+      "count": 47
+    },
+    {
+      "diagnosis": "Obesity, unspecified",
+      "count": 43
+    },
+    {
+      "diagnosis": "Anemia, unspecified",
+      "count": 41
+    },
+    {
+      "diagnosis": "Long term (current) use of insulin",
+      "count": 37
+    },
+    {
+      "diagnosis": "Urinary tract infection, site not specified",
+      "count": 36
+    },
+    {
+      "diagnosis": "Personal history of nicotine dependence",
+      "count": 35
+    },
+    {
+      "diagnosis": "Atrial fibrillation",
+      "count": 34
+    },
+    {
+      "diagnosis": "Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled",
+      "count": 33
+    }
+  ],
+  "top_medications": [
+    {
+      "drug": "Insulin",
+      "count": 872
+    },
+    {
+      "drug": "0.9% Sodium Chloride",
+      "count": 730
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "count": 562
+    },
+    {
+      "drug": "Potassium Chloride",
+      "count": 516
+    },
+    {
+      "drug": "Furosemide",
+      "count": 509
+    },
+    {
+      "drug": "5% Dextrose",
+      "count": 484
+    },
+    {
+      "drug": "Bag",
+      "count": 370
+    },
+    {
+      "drug": "Metoprolol Tartrate",
+      "count": 370
+    },
+    {
+      "drug": "Magnesium Sulfate",
+      "count": 331
+    },
+    {
+      "drug": "HYDROmorphone (Dilaudid)",
+      "count": 321
+    },
+    {
+      "drug": "Iso-Osmotic Dextrose",
+      "count": 313
+    },
+    {
+      "drug": "Acetaminophen",
+      "count": 306
+    },
+    {
+      "drug": "Sodium Chloride 0.9%",
+      "count": 291
+    },
+    {
+      "drug": "Heparin",
+      "count": 287
+    },
+    {
+      "drug": "Vancomycin",
+      "count": 270
+    }
+  ],
+  "lab_distributions": {
+    "anion_gap": {
+      "count": 230,
+      "mean": 15.42,
+      "median": 15.0,
+      "std": 4.32,
+      "min": 7.0,
+      "max": 34.0
+    },
+    "bicarbonate": {
+      "count": 230,
+      "mean": 24.03,
+      "median": 24.0,
+      "std": 4.57,
+      "min": 5.0,
+      "max": 37.0
+    },
+    "bun": {
+      "count": 233,
+      "mean": 25.71,
+      "median": 18.0,
+      "std": 20.85,
+      "min": 4.0,
+      "max": 135.0
+    },
+    "chloride": {
+      "count": 233,
+      "mean": 101.55,
+      "median": 102.0,
+      "std": 6.28,
+      "min": 87.0,
+      "max": 132.0
+    },
+    "creatinine": {
+      "count": 233,
+      "mean": 1.53,
+      "median": 1.0,
+      "std": 1.81,
+      "min": 0.2,
+      "max": 15.0
+    },
+    "glucose": {
+      "count": 228,
+      "mean": 152.06,
+      "median": 121.0,
+      "std": 87.87,
+      "min": 46.0,
+      "max": 670.0
+    },
+    "hematocrit": {
+      "count": 231,
+      "mean": 33.23,
+      "median": 33.2,
+      "std": 6.07,
+      "min": 16.0,
+      "max": 49.4
+    },
+    "hemoglobin": {
+      "count": 229,
+      "mean": 10.84,
+      "median": 10.8,
+      "std": 2.1,
+      "min": 5.6,
+      "max": 16.0
+    },
+    "platelets": {
+      "count": 229,
+      "mean": 230.88,
+      "median": 215.0,
+      "std": 115.24,
+      "min": 12.0,
+      "max": 696.0
+    },
+    "potassium": {
+      "count": 234,
+      "mean": 4.17,
+      "median": 4.1,
+      "std": 0.69,
+      "min": 2.6,
+      "max": 7.4
+    },
+    "sodium": {
+      "count": 234,
+      "mean": 137.38,
+      "median": 138.0,
+      "std": 5.38,
+      "min": 120.0,
+      "max": 164.0
+    },
+    "wbc": {
+      "count": 228,
+      "mean": 12.82,
+      "median": 9.15,
+      "std": 13.35,
+      "min": 0.2,
+      "max": 116.1
+    }
+  },
+  "missing_values": {
+    "first_anion_gap": {
+      "missing_count": 45,
+      "missing_pct": 16.36
+    },
+    "first_bicarbonate": {
+      "missing_count": 45,
+      "missing_pct": 16.36
+    },
+    "first_bun": {
+      "missing_count": 42,
+      "missing_pct": 15.27
+    },
+    "first_chloride": {
+      "missing_count": 42,
+      "missing_pct": 15.27
+    },
+    "first_creatinine": {
+      "missing_count": 42,
+      "missing_pct": 15.27
+    },
+    "first_glucose": {
+      "missing_count": 47,
+      "missing_pct": 17.09
+    },
+    "first_hematocrit": {
+      "missing_count": 44,
+      "missing_pct": 16.0
+    },
+    "first_hemoglobin": {
+      "missing_count": 46,
+      "missing_pct": 16.73
+    },
+    "first_platelets": {
+      "missing_count": 46,
+      "missing_pct": 16.73
+    },
+    "first_potassium": {
+      "missing_count": 41,
+      "missing_pct": 14.91
+    },
+    "first_sodium": {
+      "missing_count": 41,
+      "missing_pct": 14.91
+    },
+    "first_wbc": {
+      "missing_count": 47,
+      "missing_pct": 17.09
+    },
+    "anchor_age": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "gender": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "admission_type": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "insurance": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    }
+  },
+  "deduplication_stats": {
+    "patients_duplicates": 0,
+    "admissions_duplicates": 0,
+    "diagnoses_duplicates": 0,
+    "labevents_duplicates": 189,
+    "prescriptions_duplicates": 824,
+    "icustays_duplicates": 0
+  },
+  "generated_charts": [
+    "eda_demographics_outcomes.png",
+    "eda_los_distribution.png",
+    "eda_top_diagnoses.png",
+    "eda_top_medications.png",
+    "eda_missing_values.png"
+  ]
+}

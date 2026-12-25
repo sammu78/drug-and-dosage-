@@ -1,0 +1,260 @@
+{
+  "model_family": "PyTorch LSTM",
+  "justification_and_limitations": "A compact 1-layer LSTM was evaluated because MIMIC-IV provides timestamped [-6h, +24h] lab trajectories. However, because the authorized demo cohort contains 100 unique patients (275 admissions) with sparse sampling across 5-hour bins, regularized tabular ML models remain stronger or more stable baselines than deep neural networks.",
+  "tasks": {
+    "prolonged_los": {
+      "task_label": "Prolonged Hospital Stay (LOS >= 7 Days)",
+      "architecture": "ClinicalOutcomeLSTM (LayerNorm -> 1-Layer LSTM[32] -> MeanPool -> Linear[32->16->1])",
+      "sequence_shape": [
+        6,
+        12
+      ],
+      "time_bins_hours": [
+        [
+          -6.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          4.0
+        ],
+        [
+          4.0,
+          9.0
+        ],
+        [
+          9.0,
+          14.0
+        ],
+        [
+          14.0,
+          19.0
+        ],
+        [
+          19.0,
+          24.01
+        ]
+      ],
+      "input_channels": [
+        "anion_gap",
+        "bicarbonate",
+        "bun",
+        "chloride",
+        "creatinine",
+        "glucose",
+        "hematocrit",
+        "hemoglobin",
+        "platelets",
+        "potassium",
+        "sodium",
+        "wbc"
+      ],
+      "metrics": {
+        "accuracy": 0.569,
+        "precision": 0.3929,
+        "recall": 0.5789,
+        "f1_score": 0.4681,
+        "roc_auc": 0.6323,
+        "confusion_matrix": {
+          "labels": [
+            "Negative (0)",
+            "Positive (1)"
+          ],
+          "matrix": [
+            [
+              22,
+              17
+            ],
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        "error_analysis": {
+          "true_negatives": 22,
+          "false_positives": 17,
+          "false_negatives": 8,
+          "true_positives": 11,
+          "false_positive_rate": 0.4359,
+          "false_negative_rate": 0.4211,
+          "mean_predicted_prob_positive": 0.5921,
+          "mean_predicted_prob_negative": 0.4415
+        },
+        "epochs": 35,
+        "final_train_loss": 0.4797,
+        "loss_history": [
+          0.9194,
+          0.9189,
+          0.9168,
+          0.9158,
+          0.9166,
+          0.9077,
+          0.906,
+          0.8994,
+          0.8899,
+          0.8807,
+          0.872,
+          0.8636,
+          0.8504,
+          0.8312,
+          0.801,
+          0.7799,
+          0.7788,
+          0.7195,
+          0.721,
+          0.6999,
+          0.6719,
+          0.6449,
+          0.6695,
+          0.6063,
+          0.5884,
+          0.5592,
+          0.5701,
+          0.5242,
+          0.5324,
+          0.5528,
+          0.4862,
+          0.4783,
+          0.4667,
+          0.4564,
+          0.4797
+        ]
+      },
+      "comparison_vs_best_ml": {
+        "best_ml_model": "logistic_regression",
+        "best_ml_roc_auc": 0.6397,
+        "lstm_roc_auc": 0.6323,
+        "dl_improves_over_ml": false,
+        "interpretation": "Tabular ML outperformed LSTM on held-out ROC-AUC, which is expected on a small cohort (100 patients / 275 admissions) where sparse 5-hour lab bins limit deep sequence learning."
+      }
+    },
+    "icu_admission": {
+      "task_label": "ICU Admission / Transfer Risk",
+      "architecture": "ClinicalOutcomeLSTM (LayerNorm -> 1-Layer LSTM[32] -> MeanPool -> Linear[32->16->1])",
+      "sequence_shape": [
+        6,
+        12
+      ],
+      "time_bins_hours": [
+        [
+          -6.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          4.0
+        ],
+        [
+          4.0,
+          9.0
+        ],
+        [
+          9.0,
+          14.0
+        ],
+        [
+          14.0,
+          19.0
+        ],
+        [
+          19.0,
+          24.01
+        ]
+      ],
+      "input_channels": [
+        "anion_gap",
+        "bicarbonate",
+        "bun",
+        "chloride",
+        "creatinine",
+        "glucose",
+        "hematocrit",
+        "hemoglobin",
+        "platelets",
+        "potassium",
+        "sodium",
+        "wbc"
+      ],
+      "metrics": {
+        "accuracy": 0.6897,
+        "precision": 0.7273,
+        "recall": 0.7273,
+        "f1_score": 0.7273,
+        "roc_auc": 0.723,
+        "confusion_matrix": {
+          "labels": [
+            "Negative (0)",
+            "Positive (1)"
+          ],
+          "matrix": [
+            [
+              16,
+              9
+            ],
+            [
+              9,
+              24
+            ]
+          ]
+        },
+        "error_analysis": {
+          "true_negatives": 16,
+          "false_positives": 9,
+          "false_negatives": 9,
+          "true_positives": 24,
+          "false_positive_rate": 0.36,
+          "false_negative_rate": 0.2727,
+          "mean_predicted_prob_positive": 0.6655,
+          "mean_predicted_prob_negative": 0.3932
+        },
+        "epochs": 35,
+        "final_train_loss": 0.35,
+        "loss_history": [
+          0.7816,
+          0.7765,
+          0.7704,
+          0.7657,
+          0.7581,
+          0.7467,
+          0.7182,
+          0.7061,
+          0.684,
+          0.6699,
+          0.6636,
+          0.6489,
+          0.601,
+          0.6075,
+          0.5923,
+          0.585,
+          0.5714,
+          0.5113,
+          0.5222,
+          0.4746,
+          0.489,
+          0.4777,
+          0.4852,
+          0.4503,
+          0.4489,
+          0.4031,
+          0.4234,
+          0.4053,
+          0.4029,
+          0.3971,
+          0.3781,
+          0.3535,
+          0.3888,
+          0.3747,
+          0.35
+        ]
+      },
+      "comparison_vs_best_ml": {
+        "best_ml_model": "xgboost",
+        "best_ml_roc_auc": 0.8255,
+        "lstm_roc_auc": 0.723,
+        "dl_improves_over_ml": false,
+        "interpretation": "Tabular ML outperformed LSTM on held-out ROC-AUC, which is expected on a small cohort (100 patients / 275 admissions) where sparse 5-hour lab bins limit deep sequence learning."
+      }
+    }
+  }
+}

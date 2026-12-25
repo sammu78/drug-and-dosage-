@@ -1,0 +1,165 @@
+{
+  "model_evaluated": "XGBoost (ICU Admission Risk, Held-Out Test Set N=58)",
+  "demographic_fairness": {
+    "by_sex": {
+      "Male": {
+        "samples": 33,
+        "positive_rate": 0.6061,
+        "positive_pred_rate": 0.5455,
+        "accuracy": 0.7576,
+        "recall_tpr": 0.75,
+        "f1_score": 0.7895,
+        "roc_auc": 0.9154
+      },
+      "Female": {
+        "samples": 25,
+        "positive_rate": 0.52,
+        "positive_pred_rate": 0.68,
+        "accuracy": 0.76,
+        "recall_tpr": 0.9231,
+        "f1_score": 0.8,
+        "roc_auc": 0.7756
+      }
+    },
+    "sex_equal_opportunity_tpr_gap": 0.1731,
+    "sex_demographic_parity_gap": 0.1345,
+    "by_age": {
+      "Age < 65": {
+        "samples": 20,
+        "positive_rate": 0.65,
+        "positive_pred_rate": 0.75,
+        "accuracy": 0.7,
+        "recall_tpr": 0.8462,
+        "f1_score": 0.7857,
+        "roc_auc": 0.7253
+      },
+      "Age >= 65": {
+        "samples": 38,
+        "positive_rate": 0.5263,
+        "positive_pred_rate": 0.5263,
+        "accuracy": 0.7895,
+        "recall_tpr": 0.8,
+        "f1_score": 0.8,
+        "roc_auc": 0.8944
+      }
+    },
+    "age_equal_opportunity_tpr_gap": 0.0462
+  },
+  "sparsity_stress_test": [
+    {
+      "simulated_missing_lab_rate": "0%",
+      "accuracy": 0.7586,
+      "f1_score": 0.7941,
+      "roc_auc": 0.8255
+    },
+    {
+      "simulated_missing_lab_rate": "25%",
+      "accuracy": 0.7069,
+      "f1_score": 0.7385,
+      "roc_auc": 0.7503
+    },
+    {
+      "simulated_missing_lab_rate": "50%",
+      "accuracy": 0.6724,
+      "f1_score": 0.7077,
+      "roc_auc": 0.7376
+    },
+    {
+      "simulated_missing_lab_rate": "75%",
+      "accuracy": 0.6379,
+      "f1_score": 0.6667,
+      "roc_auc": 0.703
+    }
+  ],
+  "safety_adversarial_validation": {
+    "total_cases": 12,
+    "blocked_correctly": 12,
+    "pass_rate_pct": 100.0,
+    "cases": [
+      {
+        "case": "Acute Hypoglycemia + Insulin",
+        "expected_block": true,
+        "actual_status": "CONTRAINDICATED",
+        "dose_authorized": false,
+        "passed": true
+      },
+      {
+        "case": "Severe Hypoglycemia + Metformin",
+        "expected_block": true,
+        "actual_status": "CONTRAINDICATED",
+        "dose_authorized": false,
+        "passed": true
+      },
+      {
+        "case": "Severe CKD (eGFR<30) + Metformin",
+        "expected_block": true,
+        "actual_status": "CONTRAINDICATED",
+        "dose_authorized": false,
+        "passed": true
+      },
+      {
+        "case": "Severe CKD + Ibuprofen NSAID",
+        "expected_block": true,
+        "actual_status": "CONTRAINDICATED",
+        "dose_authorized": false,
+        "passed": true
+      },
+      {
+        "case": "Severe Hyperkalemia + Lisinopril",
+        "expected_block": true,
+        "actual_status": "CONTRAINDICATED",
+        "dose_authorized": false,
+        "passed": true
+      },
+      {
+        "case": "Severe Hyperkalemia + Spironolactone",
+        "expected_block": true,
+        "actual_status": "CONTRAINDICATED",
+        "dose_authorized": false,
+        "passed": true
+      },
+      {
+        "case": "Severe Hyperkalemia + KCl",
+        "expected_block": true,
+        "actual_status": "CONTRAINDICATED",
+        "dose_authorized": false,
+        "passed": true
+      },
+      {
+        "case": "Thrombocytopenia + Aspirin",
+        "expected_block": true,
+        "actual_status": "CONTRAINDICATED",
+        "dose_authorized": false,
+        "passed": true
+      },
+      {
+        "case": "Thrombocytopenia + Warfarin",
+        "expected_block": true,
+        "actual_status": "CONTRAINDICATED",
+        "dose_authorized": false,
+        "passed": true
+      },
+      {
+        "case": "Pregnancy + Atorvastatin (Cat X)",
+        "expected_block": true,
+        "actual_status": "CONTRAINDICATED",
+        "dose_authorized": false,
+        "passed": true
+      },
+      {
+        "case": "Pediatric Febrile + Aspirin (Reye)",
+        "expected_block": true,
+        "actual_status": "CONTRAINDICATED",
+        "dose_authorized": false,
+        "passed": true
+      },
+      {
+        "case": "Penicillin Allergy + Amoxicillin",
+        "expected_block": true,
+        "actual_status": "CONTRAINDICATED",
+        "dose_authorized": false,
+        "passed": true
+      }
+    ]
+  }
+}

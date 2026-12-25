@@ -1,0 +1,2549 @@
+{
+  "disclaimer": "SHAP explanations quantify how input features shift the trained model's mathematical output. They do not prove clinical causation or medical responsibility.",
+  "generated_plots": [
+    "shap_global_prolonged_los_logistic_regression.png",
+    "shap_global_prolonged_los_random_forest.png",
+    "shap_summary_prolonged_los_random_forest.png",
+    "shap_global_prolonged_los_xgboost.png",
+    "shap_summary_prolonged_los_xgboost.png",
+    "shap_global_icu_admission_logistic_regression.png",
+    "shap_global_icu_admission_random_forest.png",
+    "shap_summary_icu_admission_random_forest.png",
+    "shap_global_icu_admission_xgboost.png",
+    "shap_summary_icu_admission_xgboost.png"
+  ],
+  "tasks": {
+    "prolonged_los": {
+      "models": {
+        "logistic_regression": {
+          "global_importance": [
+            {
+              "feature": "is_emergency_admit",
+              "label": "Emergency / Urgent Admission",
+              "mean_abs_shap": 0.48213
+            },
+            {
+              "feature": "early_lab_count",
+              "label": "First-24h Lab Tests Ordered",
+              "mean_abs_shap": 0.45892
+            },
+            {
+              "feature": "bun_creatinine_ratio",
+              "label": "BUN / Creatinine Ratio",
+              "mean_abs_shap": 0.41522
+            },
+            {
+              "feature": "ed_visit_flag",
+              "label": "ED Registration Flag",
+              "mean_abs_shap": 0.31395
+            },
+            {
+              "feature": "first_bun",
+              "label": "Blood Urea Nitrogen (mg/dL)",
+              "mean_abs_shap": 0.28582
+            },
+            {
+              "feature": "abnormal_lab_ratio",
+              "label": "Abnormal Lab Ratio (First 24h)",
+              "mean_abs_shap": 0.22513
+            },
+            {
+              "feature": "first_creatinine",
+              "label": "Serum Creatinine (mg/dL)",
+              "mean_abs_shap": 0.21076
+            },
+            {
+              "feature": "first_potassium",
+              "label": "Potassium (mEq/L)",
+              "mean_abs_shap": 0.19739
+            },
+            {
+              "feature": "first_glucose",
+              "label": "Blood Glucose (mg/dL)",
+              "mean_abs_shap": 0.18436
+            },
+            {
+              "feature": "first_anion_gap",
+              "label": "Anion Gap (mEq/L)",
+              "mean_abs_shap": 0.15063
+            },
+            {
+              "feature": "early_abnormal_lab_count",
+              "label": "First-24h Abnormal Lab Flags",
+              "mean_abs_shap": 0.14192
+            },
+            {
+              "feature": "first_hemoglobin",
+              "label": "Hemoglobin (g/dL)",
+              "mean_abs_shap": 0.13856
+            },
+            {
+              "feature": "first_sodium",
+              "label": "Sodium (mEq/L)",
+              "mean_abs_shap": 0.13833
+            },
+            {
+              "feature": "first_wbc",
+              "label": "White Blood Cells (K/uL)",
+              "mean_abs_shap": 0.11685
+            },
+            {
+              "feature": "first_platelets",
+              "label": "Platelets (K/uL)",
+              "mean_abs_shap": 0.08894
+            },
+            {
+              "feature": "first_bicarbonate",
+              "label": "Bicarbonate (mEq/L)",
+              "mean_abs_shap": 0.07048
+            },
+            {
+              "feature": "first_chloride",
+              "label": "Chloride (mEq/L)",
+              "mean_abs_shap": 0.05418
+            },
+            {
+              "feature": "gender_male",
+              "label": "Male Sex (1=M, 0=F)",
+              "mean_abs_shap": 0.02041
+            },
+            {
+              "feature": "anchor_age",
+              "label": "Age (years)",
+              "mean_abs_shap": 0.01433
+            },
+            {
+              "feature": "first_hematocrit",
+              "label": "Hematocrit (%)",
+              "mean_abs_shap": 0.01226
+            }
+          ],
+          "additivity_max_error": 0.0,
+          "additivity_verified": true,
+          "sample_explanations": [
+            {
+              "sample_index": 1,
+              "actual_outcome": 0,
+              "predicted_probability": 0.469,
+              "base_value": -0.20669,
+              "top_contributions": [
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.40801
+                },
+                {
+                  "feature": "first_bun",
+                  "label": "Blood Urea Nitrogen (mg/dL)",
+                  "value": 8.0,
+                  "shap_value": -0.3775
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 6.1,
+                  "shap_value": -0.3733
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 13.33,
+                  "shap_value": 0.31949
+                },
+                {
+                  "feature": "first_bicarbonate",
+                  "label": "Bicarbonate (mEq/L)",
+                  "value": 14.0,
+                  "shap_value": -0.28258
+                },
+                {
+                  "feature": "first_creatinine",
+                  "label": "Serum Creatinine (mg/dL)",
+                  "value": 0.6,
+                  "shap_value": 0.26806
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 24.0,
+                  "shap_value": 0.26763
+                },
+                {
+                  "feature": "first_glucose",
+                  "label": "Blood Glucose (mg/dL)",
+                  "value": 58.0,
+                  "shap_value": 0.22783
+                }
+              ]
+            },
+            {
+              "sample_index": 2,
+              "actual_outcome": 0,
+              "predicted_probability": 0.4519,
+              "base_value": -0.20669,
+              "top_contributions": [
+                {
+                  "feature": "ed_visit_flag",
+                  "label": "ED Registration Flag",
+                  "value": 0.0,
+                  "shap_value": 0.46761
+                },
+                {
+                  "feature": "abnormal_lab_ratio",
+                  "label": "Abnormal Lab Ratio (First 24h)",
+                  "value": 0.08,
+                  "shap_value": -0.41728
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.40801
+                },
+                {
+                  "feature": "first_bun",
+                  "label": "Blood Urea Nitrogen (mg/dL)",
+                  "value": 12.0,
+                  "shap_value": -0.27322
+                },
+                {
+                  "feature": "first_creatinine",
+                  "label": "Serum Creatinine (mg/dL)",
+                  "value": 0.6,
+                  "shap_value": 0.26806
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 12.0,
+                  "shap_value": -0.21897
+                },
+                {
+                  "feature": "first_anion_gap",
+                  "label": "Anion Gap (mEq/L)",
+                  "value": 18.0,
+                  "shap_value": -0.16516
+                },
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 1.0,
+                  "shap_value": -0.1602
+                }
+              ]
+            },
+            {
+              "sample_index": 3,
+              "actual_outcome": 0,
+              "predicted_probability": 0.8717,
+              "base_value": -0.20669,
+              "top_contributions": [
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 38.0,
+                  "shap_value": 0.83533
+                },
+                {
+                  "feature": "first_wbc",
+                  "label": "White Blood Cells (K/uL)",
+                  "value": 36.8,
+                  "shap_value": 0.58811
+                },
+                {
+                  "feature": "ed_visit_flag",
+                  "label": "ED Registration Flag",
+                  "value": 0.0,
+                  "shap_value": 0.46761
+                },
+                {
+                  "feature": "abnormal_lab_ratio",
+                  "label": "Abnormal Lab Ratio (First 24h)",
+                  "value": 0.63,
+                  "shap_value": 0.45222
+                },
+                {
+                  "feature": "first_anion_gap",
+                  "label": "Anion Gap (mEq/L)",
+                  "value": 23.0,
+                  "shap_value": -0.44993
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.40801
+                },
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 24.0,
+                  "shap_value": 0.40493
+                },
+                {
+                  "feature": "first_glucose",
+                  "label": "Blood Glucose (mg/dL)",
+                  "value": 264.0,
+                  "shap_value": -0.368
+                }
+              ]
+            },
+            {
+              "sample_index": 4,
+              "actual_outcome": 1,
+              "predicted_probability": 0.5846,
+              "base_value": -0.20669,
+              "top_contributions": [
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.40801
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 12.0,
+                  "shap_value": 0.39212
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 26.0,
+                  "shap_value": 0.34873
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 14.9,
+                  "shap_value": 0.3396
+                },
+                {
+                  "feature": "first_anion_gap",
+                  "label": "Anion Gap (mEq/L)",
+                  "value": 21.0,
+                  "shap_value": -0.33602
+                },
+                {
+                  "feature": "first_bun",
+                  "label": "Blood Urea Nitrogen (mg/dL)",
+                  "value": 12.0,
+                  "shap_value": -0.27322
+                },
+                {
+                  "feature": "first_bicarbonate",
+                  "label": "Bicarbonate (mEq/L)",
+                  "value": 16.0,
+                  "shap_value": -0.22991
+                },
+                {
+                  "feature": "ed_visit_flag",
+                  "label": "ED Registration Flag",
+                  "value": 1.0,
+                  "shap_value": -0.22005
+                }
+              ]
+            },
+            {
+              "sample_index": 5,
+              "actual_outcome": 1,
+              "predicted_probability": 0.6803,
+              "base_value": -0.20669,
+              "top_contributions": [
+                {
+                  "feature": "ed_visit_flag",
+                  "label": "ED Registration Flag",
+                  "value": 0.0,
+                  "shap_value": 0.46761
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.40801
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 13.64,
+                  "shap_value": 0.30298
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 12.0,
+                  "shap_value": -0.21897
+                },
+                {
+                  "feature": "first_bun",
+                  "label": "Blood Urea Nitrogen (mg/dL)",
+                  "value": 15.0,
+                  "shap_value": -0.19501
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 13.1,
+                  "shap_value": 0.19378
+                },
+                {
+                  "feature": "first_wbc",
+                  "label": "White Blood Cells (K/uL)",
+                  "value": 5.9,
+                  "shap_value": -0.17066
+                },
+                {
+                  "feature": "first_potassium",
+                  "label": "Potassium (mEq/L)",
+                  "value": 3.8,
+                  "shap_value": 0.15608
+                }
+              ]
+            }
+          ]
+        },
+        "random_forest": {
+          "global_importance": [
+            {
+              "feature": "is_emergency_admit",
+              "label": "Emergency / Urgent Admission",
+              "mean_abs_shap": 0.03799
+            },
+            {
+              "feature": "early_lab_count",
+              "label": "First-24h Lab Tests Ordered",
+              "mean_abs_shap": 0.03431
+            },
+            {
+              "feature": "early_abnormal_lab_count",
+              "label": "First-24h Abnormal Lab Flags",
+              "mean_abs_shap": 0.02496
+            },
+            {
+              "feature": "first_wbc",
+              "label": "White Blood Cells (K/uL)",
+              "mean_abs_shap": 0.0232
+            },
+            {
+              "feature": "first_hematocrit",
+              "label": "Hematocrit (%)",
+              "mean_abs_shap": 0.02206
+            },
+            {
+              "feature": "first_platelets",
+              "label": "Platelets (K/uL)",
+              "mean_abs_shap": 0.01891
+            },
+            {
+              "feature": "first_hemoglobin",
+              "label": "Hemoglobin (g/dL)",
+              "mean_abs_shap": 0.01873
+            },
+            {
+              "feature": "abnormal_lab_ratio",
+              "label": "Abnormal Lab Ratio (First 24h)",
+              "mean_abs_shap": 0.01827
+            },
+            {
+              "feature": "ed_visit_flag",
+              "label": "ED Registration Flag",
+              "mean_abs_shap": 0.01536
+            },
+            {
+              "feature": "anchor_age",
+              "label": "Age (years)",
+              "mean_abs_shap": 0.01532
+            },
+            {
+              "feature": "first_chloride",
+              "label": "Chloride (mEq/L)",
+              "mean_abs_shap": 0.01252
+            },
+            {
+              "feature": "first_sodium",
+              "label": "Sodium (mEq/L)",
+              "mean_abs_shap": 0.01216
+            },
+            {
+              "feature": "first_potassium",
+              "label": "Potassium (mEq/L)",
+              "mean_abs_shap": 0.01126
+            },
+            {
+              "feature": "first_bun",
+              "label": "Blood Urea Nitrogen (mg/dL)",
+              "mean_abs_shap": 0.01068
+            },
+            {
+              "feature": "first_creatinine",
+              "label": "Serum Creatinine (mg/dL)",
+              "mean_abs_shap": 0.01041
+            },
+            {
+              "feature": "first_glucose",
+              "label": "Blood Glucose (mg/dL)",
+              "mean_abs_shap": 0.00875
+            },
+            {
+              "feature": "first_anion_gap",
+              "label": "Anion Gap (mEq/L)",
+              "mean_abs_shap": 0.00824
+            },
+            {
+              "feature": "bun_creatinine_ratio",
+              "label": "BUN / Creatinine Ratio",
+              "mean_abs_shap": 0.00797
+            },
+            {
+              "feature": "first_bicarbonate",
+              "label": "Bicarbonate (mEq/L)",
+              "mean_abs_shap": 0.00616
+            },
+            {
+              "feature": "gender_male",
+              "label": "Male Sex (1=M, 0=F)",
+              "mean_abs_shap": 0.00289
+            }
+          ],
+          "additivity_max_error": 0.0,
+          "additivity_verified": true,
+          "sample_explanations": [
+            {
+              "sample_index": 1,
+              "actual_outcome": 0,
+              "predicted_probability": 0.5296,
+              "base_value": 0.5008,
+              "top_contributions": [
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.02642
+                },
+                {
+                  "feature": "first_platelets",
+                  "label": "Platelets (K/uL)",
+                  "value": 400.0,
+                  "shap_value": 0.02499
+                },
+                {
+                  "feature": "first_glucose",
+                  "label": "Blood Glucose (mg/dL)",
+                  "value": 58.0,
+                  "shap_value": -0.02465
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 19.9,
+                  "shap_value": 0.02312
+                },
+                {
+                  "feature": "first_wbc",
+                  "label": "White Blood Cells (K/uL)",
+                  "value": 8.1,
+                  "shap_value": -0.01996
+                },
+                {
+                  "feature": "first_bicarbonate",
+                  "label": "Bicarbonate (mEq/L)",
+                  "value": 14.0,
+                  "shap_value": 0.01683
+                },
+                {
+                  "feature": "first_anion_gap",
+                  "label": "Anion Gap (mEq/L)",
+                  "value": 19.0,
+                  "shap_value": -0.0145
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 6.1,
+                  "shap_value": 0.01414
+                }
+              ]
+            },
+            {
+              "sample_index": 2,
+              "actual_outcome": 0,
+              "predicted_probability": 0.2894,
+              "base_value": 0.5008,
+              "top_contributions": [
+                {
+                  "feature": "abnormal_lab_ratio",
+                  "label": "Abnormal Lab Ratio (First 24h)",
+                  "value": 0.08,
+                  "shap_value": -0.06122
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 38.1,
+                  "shap_value": -0.05269
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.04731
+                },
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 1.0,
+                  "shap_value": -0.03676
+                },
+                {
+                  "feature": "ed_visit_flag",
+                  "label": "ED Registration Flag",
+                  "value": 0.0,
+                  "shap_value": 0.02949
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 12.0,
+                  "shap_value": -0.02727
+                },
+                {
+                  "feature": "first_wbc",
+                  "label": "White Blood Cells (K/uL)",
+                  "value": 9.5,
+                  "shap_value": -0.02093
+                },
+                {
+                  "feature": "first_creatinine",
+                  "label": "Serum Creatinine (mg/dL)",
+                  "value": 0.6,
+                  "shap_value": -0.01504
+                }
+              ]
+            },
+            {
+              "sample_index": 3,
+              "actual_outcome": 0,
+              "predicted_probability": 0.6419,
+              "base_value": 0.5008,
+              "top_contributions": [
+                {
+                  "feature": "first_wbc",
+                  "label": "White Blood Cells (K/uL)",
+                  "value": 36.8,
+                  "shap_value": 0.05649
+                },
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 24.0,
+                  "shap_value": 0.05266
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 38.0,
+                  "shap_value": 0.04573
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 14.0,
+                  "shap_value": 0.02276
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 40.6,
+                  "shap_value": -0.02099
+                },
+                {
+                  "feature": "abnormal_lab_ratio",
+                  "label": "Abnormal Lab Ratio (First 24h)",
+                  "value": 0.63,
+                  "shap_value": 0.01631
+                },
+                {
+                  "feature": "first_anion_gap",
+                  "label": "Anion Gap (mEq/L)",
+                  "value": 23.0,
+                  "shap_value": -0.01479
+                },
+                {
+                  "feature": "first_platelets",
+                  "label": "Platelets (K/uL)",
+                  "value": 176.0,
+                  "shap_value": -0.01439
+                }
+              ]
+            },
+            {
+              "sample_index": 4,
+              "actual_outcome": 1,
+              "predicted_probability": 0.567,
+              "base_value": 0.5008,
+              "top_contributions": [
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 14.9,
+                  "shap_value": 0.04059
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.03046
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 43.8,
+                  "shap_value": 0.02521
+                },
+                {
+                  "feature": "first_anion_gap",
+                  "label": "Anion Gap (mEq/L)",
+                  "value": 21.0,
+                  "shap_value": -0.02146
+                },
+                {
+                  "feature": "abnormal_lab_ratio",
+                  "label": "Abnormal Lab Ratio (First 24h)",
+                  "value": 0.27,
+                  "shap_value": 0.01613
+                },
+                {
+                  "feature": "first_platelets",
+                  "label": "Platelets (K/uL)",
+                  "value": 194.0,
+                  "shap_value": -0.01541
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 26.0,
+                  "shap_value": 0.01452
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 12.0,
+                  "shap_value": 0.01432
+                }
+              ]
+            },
+            {
+              "sample_index": 5,
+              "actual_outcome": 1,
+              "predicted_probability": 0.5878,
+              "base_value": 0.5008,
+              "top_contributions": [
+                {
+                  "feature": "first_sodium",
+                  "label": "Sodium (mEq/L)",
+                  "value": 142.0,
+                  "shap_value": 0.03929
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.03704
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 38.9,
+                  "shap_value": -0.03179
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 13.1,
+                  "shap_value": 0.02343
+                },
+                {
+                  "feature": "anchor_age",
+                  "label": "Age (years)",
+                  "value": 78.0,
+                  "shap_value": 0.02241
+                },
+                {
+                  "feature": "ed_visit_flag",
+                  "label": "ED Registration Flag",
+                  "value": 0.0,
+                  "shap_value": 0.01571
+                },
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 105.0,
+                  "shap_value": -0.01393
+                },
+                {
+                  "feature": "first_bun",
+                  "label": "Blood Urea Nitrogen (mg/dL)",
+                  "value": 15.0,
+                  "shap_value": 0.01145
+                }
+              ]
+            }
+          ]
+        },
+        "xgboost": {
+          "global_importance": [
+            {
+              "feature": "early_lab_count",
+              "label": "First-24h Lab Tests Ordered",
+              "mean_abs_shap": 0.28946
+            },
+            {
+              "feature": "is_emergency_admit",
+              "label": "Emergency / Urgent Admission",
+              "mean_abs_shap": 0.24572
+            },
+            {
+              "feature": "anchor_age",
+              "label": "Age (years)",
+              "mean_abs_shap": 0.23954
+            },
+            {
+              "feature": "ed_visit_flag",
+              "label": "ED Registration Flag",
+              "mean_abs_shap": 0.20762
+            },
+            {
+              "feature": "early_abnormal_lab_count",
+              "label": "First-24h Abnormal Lab Flags",
+              "mean_abs_shap": 0.20705
+            },
+            {
+              "feature": "abnormal_lab_ratio",
+              "label": "Abnormal Lab Ratio (First 24h)",
+              "mean_abs_shap": 0.20355
+            },
+            {
+              "feature": "first_bun",
+              "label": "Blood Urea Nitrogen (mg/dL)",
+              "mean_abs_shap": 0.18748
+            },
+            {
+              "feature": "first_platelets",
+              "label": "Platelets (K/uL)",
+              "mean_abs_shap": 0.17836
+            },
+            {
+              "feature": "first_glucose",
+              "label": "Blood Glucose (mg/dL)",
+              "mean_abs_shap": 0.16971
+            },
+            {
+              "feature": "first_hematocrit",
+              "label": "Hematocrit (%)",
+              "mean_abs_shap": 0.15762
+            },
+            {
+              "feature": "bun_creatinine_ratio",
+              "label": "BUN / Creatinine Ratio",
+              "mean_abs_shap": 0.15594
+            },
+            {
+              "feature": "first_wbc",
+              "label": "White Blood Cells (K/uL)",
+              "mean_abs_shap": 0.14666
+            },
+            {
+              "feature": "first_chloride",
+              "label": "Chloride (mEq/L)",
+              "mean_abs_shap": 0.12877
+            },
+            {
+              "feature": "first_potassium",
+              "label": "Potassium (mEq/L)",
+              "mean_abs_shap": 0.11076
+            },
+            {
+              "feature": "first_hemoglobin",
+              "label": "Hemoglobin (g/dL)",
+              "mean_abs_shap": 0.11044
+            },
+            {
+              "feature": "first_sodium",
+              "label": "Sodium (mEq/L)",
+              "mean_abs_shap": 0.05603
+            },
+            {
+              "feature": "first_bicarbonate",
+              "label": "Bicarbonate (mEq/L)",
+              "mean_abs_shap": 0.05302
+            },
+            {
+              "feature": "first_creatinine",
+              "label": "Serum Creatinine (mg/dL)",
+              "mean_abs_shap": 0.02344
+            },
+            {
+              "feature": "first_anion_gap",
+              "label": "Anion Gap (mEq/L)",
+              "mean_abs_shap": 0.01562
+            },
+            {
+              "feature": "gender_male",
+              "label": "Male Sex (1=M, 0=F)",
+              "mean_abs_shap": 0.0
+            }
+          ],
+          "additivity_max_error": 7e-07,
+          "additivity_verified": true,
+          "sample_explanations": [
+            {
+              "sample_index": 1,
+              "actual_outcome": 0,
+              "predicted_probability": 0.9299,
+              "base_value": -0.00486,
+              "top_contributions": [
+                {
+                  "feature": "first_glucose",
+                  "label": "Blood Glucose (mg/dL)",
+                  "value": 58.0,
+                  "shap_value": 0.98962
+                },
+                {
+                  "feature": "first_platelets",
+                  "label": "Platelets (K/uL)",
+                  "value": 400.0,
+                  "shap_value": 0.55456
+                },
+                {
+                  "feature": "anchor_age",
+                  "label": "Age (years)",
+                  "value": 79.0,
+                  "shap_value": 0.31956
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 13.33,
+                  "shap_value": 0.28135
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.20133
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 6.1,
+                  "shap_value": 0.16999
+                },
+                {
+                  "feature": "abnormal_lab_ratio",
+                  "label": "Abnormal Lab Ratio (First 24h)",
+                  "value": 0.33,
+                  "shap_value": 0.14
+                },
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 8.0,
+                  "shap_value": -0.13119
+                }
+              ]
+            },
+            {
+              "sample_index": 2,
+              "actual_outcome": 0,
+              "predicted_probability": 0.3637,
+              "base_value": -0.00486,
+              "top_contributions": [
+                {
+                  "feature": "abnormal_lab_ratio",
+                  "label": "Abnormal Lab Ratio (First 24h)",
+                  "value": 0.08,
+                  "shap_value": -0.59303
+                },
+                {
+                  "feature": "ed_visit_flag",
+                  "label": "ED Registration Flag",
+                  "value": 0.0,
+                  "shap_value": 0.40486
+                },
+                {
+                  "feature": "anchor_age",
+                  "label": "Age (years)",
+                  "value": 82.0,
+                  "shap_value": 0.38182
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 38.1,
+                  "shap_value": -0.32685
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.28633
+                },
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 102.0,
+                  "shap_value": 0.19778
+                },
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 1.0,
+                  "shap_value": -0.19291
+                },
+                {
+                  "feature": "first_glucose",
+                  "label": "Blood Glucose (mg/dL)",
+                  "value": 113.0,
+                  "shap_value": -0.14212
+                }
+              ]
+            },
+            {
+              "sample_index": 3,
+              "actual_outcome": 0,
+              "predicted_probability": 0.9148,
+              "base_value": -0.00486,
+              "top_contributions": [
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 24.0,
+                  "shap_value": 0.78648
+                },
+                {
+                  "feature": "first_wbc",
+                  "label": "White Blood Cells (K/uL)",
+                  "value": 36.8,
+                  "shap_value": 0.54224
+                },
+                {
+                  "feature": "anchor_age",
+                  "label": "Age (years)",
+                  "value": 81.0,
+                  "shap_value": 0.44399
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 38.0,
+                  "shap_value": 0.39384
+                },
+                {
+                  "feature": "first_bun",
+                  "label": "Blood Urea Nitrogen (mg/dL)",
+                  "value": 30.0,
+                  "shap_value": -0.32101
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 14.0,
+                  "shap_value": 0.24762
+                },
+                {
+                  "feature": "ed_visit_flag",
+                  "label": "ED Registration Flag",
+                  "value": 0.0,
+                  "shap_value": 0.16968
+                },
+                {
+                  "feature": "first_glucose",
+                  "label": "Blood Glucose (mg/dL)",
+                  "value": 264.0,
+                  "shap_value": 0.14682
+                }
+              ]
+            },
+            {
+              "sample_index": 4,
+              "actual_outcome": 1,
+              "predicted_probability": 0.7619,
+              "base_value": -0.00486,
+              "top_contributions": [
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 43.8,
+                  "shap_value": 0.60242
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.24204
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 12.0,
+                  "shap_value": 0.20938
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 26.0,
+                  "shap_value": 0.14638
+                },
+                {
+                  "feature": "first_bun",
+                  "label": "Blood Urea Nitrogen (mg/dL)",
+                  "value": 12.0,
+                  "shap_value": 0.13662
+                },
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 7.0,
+                  "shap_value": -0.10731
+                },
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 108.0,
+                  "shap_value": -0.1063
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 14.9,
+                  "shap_value": 0.10607
+                }
+              ]
+            },
+            {
+              "sample_index": 5,
+              "actual_outcome": 1,
+              "predicted_probability": 0.6877,
+              "base_value": -0.00486,
+              "top_contributions": [
+                {
+                  "feature": "anchor_age",
+                  "label": "Age (years)",
+                  "value": 78.0,
+                  "shap_value": 0.55298
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 38.9,
+                  "shap_value": -0.36421
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.28621
+                },
+                {
+                  "feature": "ed_visit_flag",
+                  "label": "ED Registration Flag",
+                  "value": 0.0,
+                  "shap_value": 0.23815
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 13.64,
+                  "shap_value": 0.22958
+                },
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 3.0,
+                  "shap_value": -0.17938
+                },
+                {
+                  "feature": "first_sodium",
+                  "label": "Sodium (mEq/L)",
+                  "value": 142.0,
+                  "shap_value": 0.17061
+                },
+                {
+                  "feature": "first_bicarbonate",
+                  "label": "Bicarbonate (mEq/L)",
+                  "value": 26.0,
+                  "shap_value": 0.14751
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "model_comparison_top_features": {
+        "logistic_regression": [
+          {
+            "feature": "is_emergency_admit",
+            "label": "Emergency / Urgent Admission",
+            "mean_abs_shap": 0.48213
+          },
+          {
+            "feature": "early_lab_count",
+            "label": "First-24h Lab Tests Ordered",
+            "mean_abs_shap": 0.45892
+          },
+          {
+            "feature": "bun_creatinine_ratio",
+            "label": "BUN / Creatinine Ratio",
+            "mean_abs_shap": 0.41522
+          },
+          {
+            "feature": "ed_visit_flag",
+            "label": "ED Registration Flag",
+            "mean_abs_shap": 0.31395
+          },
+          {
+            "feature": "first_bun",
+            "label": "Blood Urea Nitrogen (mg/dL)",
+            "mean_abs_shap": 0.28582
+          },
+          {
+            "feature": "abnormal_lab_ratio",
+            "label": "Abnormal Lab Ratio (First 24h)",
+            "mean_abs_shap": 0.22513
+          }
+        ],
+        "random_forest": [
+          {
+            "feature": "is_emergency_admit",
+            "label": "Emergency / Urgent Admission",
+            "mean_abs_shap": 0.03799
+          },
+          {
+            "feature": "early_lab_count",
+            "label": "First-24h Lab Tests Ordered",
+            "mean_abs_shap": 0.03431
+          },
+          {
+            "feature": "early_abnormal_lab_count",
+            "label": "First-24h Abnormal Lab Flags",
+            "mean_abs_shap": 0.02496
+          },
+          {
+            "feature": "first_wbc",
+            "label": "White Blood Cells (K/uL)",
+            "mean_abs_shap": 0.0232
+          },
+          {
+            "feature": "first_hematocrit",
+            "label": "Hematocrit (%)",
+            "mean_abs_shap": 0.02206
+          },
+          {
+            "feature": "first_platelets",
+            "label": "Platelets (K/uL)",
+            "mean_abs_shap": 0.01891
+          }
+        ],
+        "xgboost": [
+          {
+            "feature": "early_lab_count",
+            "label": "First-24h Lab Tests Ordered",
+            "mean_abs_shap": 0.28946
+          },
+          {
+            "feature": "is_emergency_admit",
+            "label": "Emergency / Urgent Admission",
+            "mean_abs_shap": 0.24572
+          },
+          {
+            "feature": "anchor_age",
+            "label": "Age (years)",
+            "mean_abs_shap": 0.23954
+          },
+          {
+            "feature": "ed_visit_flag",
+            "label": "ED Registration Flag",
+            "mean_abs_shap": 0.20762
+          },
+          {
+            "feature": "early_abnormal_lab_count",
+            "label": "First-24h Abnormal Lab Flags",
+            "mean_abs_shap": 0.20705
+          },
+          {
+            "feature": "abnormal_lab_ratio",
+            "label": "Abnormal Lab Ratio (First 24h)",
+            "mean_abs_shap": 0.20355
+          }
+        ]
+      }
+    },
+    "icu_admission": {
+      "models": {
+        "logistic_regression": {
+          "global_importance": [
+            {
+              "feature": "first_chloride",
+              "label": "Chloride (mEq/L)",
+              "mean_abs_shap": 1.34962
+            },
+            {
+              "feature": "bun_creatinine_ratio",
+              "label": "BUN / Creatinine Ratio",
+              "mean_abs_shap": 1.034
+            },
+            {
+              "feature": "is_emergency_admit",
+              "label": "Emergency / Urgent Admission",
+              "mean_abs_shap": 0.67393
+            },
+            {
+              "feature": "first_hemoglobin",
+              "label": "Hemoglobin (g/dL)",
+              "mean_abs_shap": 0.67381
+            },
+            {
+              "feature": "first_bun",
+              "label": "Blood Urea Nitrogen (mg/dL)",
+              "mean_abs_shap": 0.57926
+            },
+            {
+              "feature": "first_anion_gap",
+              "label": "Anion Gap (mEq/L)",
+              "mean_abs_shap": 0.57134
+            },
+            {
+              "feature": "early_lab_count",
+              "label": "First-24h Lab Tests Ordered",
+              "mean_abs_shap": 0.54469
+            },
+            {
+              "feature": "first_sodium",
+              "label": "Sodium (mEq/L)",
+              "mean_abs_shap": 0.47325
+            },
+            {
+              "feature": "early_abnormal_lab_count",
+              "label": "First-24h Abnormal Lab Flags",
+              "mean_abs_shap": 0.46517
+            },
+            {
+              "feature": "first_hematocrit",
+              "label": "Hematocrit (%)",
+              "mean_abs_shap": 0.44219
+            },
+            {
+              "feature": "first_potassium",
+              "label": "Potassium (mEq/L)",
+              "mean_abs_shap": 0.39257
+            },
+            {
+              "feature": "ed_visit_flag",
+              "label": "ED Registration Flag",
+              "mean_abs_shap": 0.28677
+            },
+            {
+              "feature": "first_creatinine",
+              "label": "Serum Creatinine (mg/dL)",
+              "mean_abs_shap": 0.24836
+            },
+            {
+              "feature": "first_glucose",
+              "label": "Blood Glucose (mg/dL)",
+              "mean_abs_shap": 0.15221
+            },
+            {
+              "feature": "anchor_age",
+              "label": "Age (years)",
+              "mean_abs_shap": 0.14853
+            },
+            {
+              "feature": "gender_male",
+              "label": "Male Sex (1=M, 0=F)",
+              "mean_abs_shap": 0.0539
+            },
+            {
+              "feature": "abnormal_lab_ratio",
+              "label": "Abnormal Lab Ratio (First 24h)",
+              "mean_abs_shap": 0.02494
+            },
+            {
+              "feature": "first_platelets",
+              "label": "Platelets (K/uL)",
+              "mean_abs_shap": 0.01973
+            },
+            {
+              "feature": "first_bicarbonate",
+              "label": "Bicarbonate (mEq/L)",
+              "mean_abs_shap": 0.01384
+            },
+            {
+              "feature": "first_wbc",
+              "label": "White Blood Cells (K/uL)",
+              "mean_abs_shap": 0.00709
+            }
+          ],
+          "additivity_max_error": 0.0,
+          "additivity_verified": true,
+          "sample_explanations": [
+            {
+              "sample_index": 1,
+              "actual_outcome": 0,
+              "predicted_probability": 0.8495,
+              "base_value": 0.09097,
+              "top_contributions": [
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 6.1,
+                  "shap_value": -1.81531
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 19.9,
+                  "shap_value": 1.16293
+                },
+                {
+                  "feature": "first_anion_gap",
+                  "label": "Anion Gap (mEq/L)",
+                  "value": 19.0,
+                  "shap_value": 0.84249
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 13.33,
+                  "shap_value": -0.79561
+                },
+                {
+                  "feature": "first_bun",
+                  "label": "Blood Urea Nitrogen (mg/dL)",
+                  "value": 8.0,
+                  "shap_value": 0.76506
+                },
+                {
+                  "feature": "first_sodium",
+                  "label": "Sodium (mEq/L)",
+                  "value": 132.0,
+                  "shap_value": 0.64365
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.57032
+                },
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 103.0,
+                  "shap_value": 0.52867
+                }
+              ]
+            },
+            {
+              "sample_index": 2,
+              "actual_outcome": 1,
+              "predicted_probability": 0.8747,
+              "base_value": 0.09097,
+              "top_contributions": [
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 12.4,
+                  "shap_value": 0.66656
+                },
+                {
+                  "feature": "first_anion_gap",
+                  "label": "Anion Gap (mEq/L)",
+                  "value": 18.0,
+                  "shap_value": 0.62647
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.57032
+                },
+                {
+                  "feature": "first_bun",
+                  "label": "Blood Urea Nitrogen (mg/dL)",
+                  "value": 12.0,
+                  "shap_value": 0.55372
+                },
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 1.0,
+                  "shap_value": -0.5251
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 38.1,
+                  "shap_value": -0.44087
+                },
+                {
+                  "feature": "ed_visit_flag",
+                  "label": "ED Registration Flag",
+                  "value": 0.0,
+                  "shap_value": 0.42712
+                },
+                {
+                  "feature": "first_creatinine",
+                  "label": "Serum Creatinine (mg/dL)",
+                  "value": 0.6,
+                  "shap_value": -0.31588
+                }
+              ]
+            },
+            {
+              "sample_index": 3,
+              "actual_outcome": 1,
+              "predicted_probability": 0.9917,
+              "base_value": 0.09097,
+              "top_contributions": [
+                {
+                  "feature": "first_anion_gap",
+                  "label": "Anion Gap (mEq/L)",
+                  "value": 23.0,
+                  "shap_value": 1.70658
+                },
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 96.0,
+                  "shap_value": -1.49357
+                },
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 24.0,
+                  "shap_value": 1.32724
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 14.0,
+                  "shap_value": 1.29688
+                },
+                {
+                  "feature": "first_sodium",
+                  "label": "Sodium (mEq/L)",
+                  "value": 129.0,
+                  "shap_value": 0.99537
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 38.0,
+                  "shap_value": 0.99147
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 40.6,
+                  "shap_value": -0.66117
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.57032
+                }
+              ]
+            },
+            {
+              "sample_index": 4,
+              "actual_outcome": 1,
+              "predicted_probability": 0.9703,
+              "base_value": 0.09097,
+              "top_contributions": [
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 108.0,
+                  "shap_value": 1.97313
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 14.9,
+                  "shap_value": 1.65143
+                },
+                {
+                  "feature": "first_anion_gap",
+                  "label": "Anion Gap (mEq/L)",
+                  "value": 21.0,
+                  "shap_value": 1.27454
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 12.0,
+                  "shap_value": -0.97649
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 43.8,
+                  "shap_value": -0.94315
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.57032
+                },
+                {
+                  "feature": "first_bun",
+                  "label": "Blood Urea Nitrogen (mg/dL)",
+                  "value": 12.0,
+                  "shap_value": 0.55372
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 26.0,
+                  "shap_value": 0.41391
+                }
+              ]
+            },
+            {
+              "sample_index": 5,
+              "actual_outcome": 1,
+              "predicted_probability": 0.7061,
+              "base_value": 0.09097,
+              "top_contributions": [
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 105.0,
+                  "shap_value": 1.10645
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 13.1,
+                  "shap_value": 0.94232
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 13.64,
+                  "shap_value": -0.75451
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.57032
+                },
+                {
+                  "feature": "first_sodium",
+                  "label": "Sodium (mEq/L)",
+                  "value": 142.0,
+                  "shap_value": -0.52875
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 38.9,
+                  "shap_value": -0.51136
+                },
+                {
+                  "feature": "ed_visit_flag",
+                  "label": "ED Registration Flag",
+                  "value": 0.0,
+                  "shap_value": 0.42712
+                },
+                {
+                  "feature": "first_bun",
+                  "label": "Blood Urea Nitrogen (mg/dL)",
+                  "value": 15.0,
+                  "shap_value": 0.39521
+                }
+              ]
+            }
+          ]
+        },
+        "random_forest": {
+          "global_importance": [
+            {
+              "feature": "first_chloride",
+              "label": "Chloride (mEq/L)",
+              "mean_abs_shap": 0.06355
+            },
+            {
+              "feature": "early_lab_count",
+              "label": "First-24h Lab Tests Ordered",
+              "mean_abs_shap": 0.04383
+            },
+            {
+              "feature": "is_emergency_admit",
+              "label": "Emergency / Urgent Admission",
+              "mean_abs_shap": 0.03889
+            },
+            {
+              "feature": "bun_creatinine_ratio",
+              "label": "BUN / Creatinine Ratio",
+              "mean_abs_shap": 0.03692
+            },
+            {
+              "feature": "early_abnormal_lab_count",
+              "label": "First-24h Abnormal Lab Flags",
+              "mean_abs_shap": 0.02184
+            },
+            {
+              "feature": "first_glucose",
+              "label": "Blood Glucose (mg/dL)",
+              "mean_abs_shap": 0.01956
+            },
+            {
+              "feature": "first_bicarbonate",
+              "label": "Bicarbonate (mEq/L)",
+              "mean_abs_shap": 0.01507
+            },
+            {
+              "feature": "first_creatinine",
+              "label": "Serum Creatinine (mg/dL)",
+              "mean_abs_shap": 0.01313
+            },
+            {
+              "feature": "first_hemoglobin",
+              "label": "Hemoglobin (g/dL)",
+              "mean_abs_shap": 0.01209
+            },
+            {
+              "feature": "first_hematocrit",
+              "label": "Hematocrit (%)",
+              "mean_abs_shap": 0.01119
+            },
+            {
+              "feature": "anchor_age",
+              "label": "Age (years)",
+              "mean_abs_shap": 0.00856
+            },
+            {
+              "feature": "first_sodium",
+              "label": "Sodium (mEq/L)",
+              "mean_abs_shap": 0.0077
+            },
+            {
+              "feature": "first_wbc",
+              "label": "White Blood Cells (K/uL)",
+              "mean_abs_shap": 0.00596
+            },
+            {
+              "feature": "abnormal_lab_ratio",
+              "label": "Abnormal Lab Ratio (First 24h)",
+              "mean_abs_shap": 0.00449
+            },
+            {
+              "feature": "first_bun",
+              "label": "Blood Urea Nitrogen (mg/dL)",
+              "mean_abs_shap": 0.00417
+            },
+            {
+              "feature": "first_anion_gap",
+              "label": "Anion Gap (mEq/L)",
+              "mean_abs_shap": 0.00358
+            },
+            {
+              "feature": "ed_visit_flag",
+              "label": "ED Registration Flag",
+              "mean_abs_shap": 0.0034
+            },
+            {
+              "feature": "first_potassium",
+              "label": "Potassium (mEq/L)",
+              "mean_abs_shap": 0.00335
+            },
+            {
+              "feature": "first_platelets",
+              "label": "Platelets (K/uL)",
+              "mean_abs_shap": 0.00273
+            },
+            {
+              "feature": "gender_male",
+              "label": "Male Sex (1=M, 0=F)",
+              "mean_abs_shap": 0.00061
+            }
+          ],
+          "additivity_max_error": 0.0,
+          "additivity_verified": true,
+          "sample_explanations": [
+            {
+              "sample_index": 1,
+              "actual_outcome": 0,
+              "predicted_probability": 0.4566,
+              "base_value": 0.49962,
+              "top_contributions": [
+                {
+                  "feature": "first_glucose",
+                  "label": "Blood Glucose (mg/dL)",
+                  "value": 58.0,
+                  "shap_value": -0.05573
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 13.33,
+                  "shap_value": -0.03795
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 24.0,
+                  "shap_value": 0.03136
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.03041
+                },
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 103.0,
+                  "shap_value": -0.0248
+                },
+                {
+                  "feature": "first_bicarbonate",
+                  "label": "Bicarbonate (mEq/L)",
+                  "value": 14.0,
+                  "shap_value": 0.02072
+                },
+                {
+                  "feature": "anchor_age",
+                  "label": "Age (years)",
+                  "value": 79.0,
+                  "shap_value": 0.01773
+                },
+                {
+                  "feature": "first_creatinine",
+                  "label": "Serum Creatinine (mg/dL)",
+                  "value": 0.6,
+                  "shap_value": 0.01762
+                }
+              ]
+            },
+            {
+              "sample_index": 2,
+              "actual_outcome": 1,
+              "predicted_probability": 0.5341,
+              "base_value": 0.49962,
+              "top_contributions": [
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.0455
+                },
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 102.0,
+                  "shap_value": -0.04436
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 20.0,
+                  "shap_value": 0.04127
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 12.0,
+                  "shap_value": -0.03947
+                },
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 1.0,
+                  "shap_value": -0.02926
+                },
+                {
+                  "feature": "first_bicarbonate",
+                  "label": "Bicarbonate (mEq/L)",
+                  "value": 23.0,
+                  "shap_value": 0.01961
+                },
+                {
+                  "feature": "anchor_age",
+                  "label": "Age (years)",
+                  "value": 82.0,
+                  "shap_value": 0.01713
+                },
+                {
+                  "feature": "abnormal_lab_ratio",
+                  "label": "Abnormal Lab Ratio (First 24h)",
+                  "value": 0.08,
+                  "shap_value": -0.01602
+                }
+              ]
+            },
+            {
+              "sample_index": 3,
+              "actual_outcome": 1,
+              "predicted_probability": 0.7587,
+              "base_value": 0.49962,
+              "top_contributions": [
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 24.0,
+                  "shap_value": 0.06
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 21.43,
+                  "shap_value": 0.04806
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 38.0,
+                  "shap_value": 0.04666
+                },
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 96.0,
+                  "shap_value": -0.0333
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.02813
+                },
+                {
+                  "feature": "first_bicarbonate",
+                  "label": "Bicarbonate (mEq/L)",
+                  "value": 14.0,
+                  "shap_value": 0.02581
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 40.6,
+                  "shap_value": 0.02059
+                },
+                {
+                  "feature": "first_glucose",
+                  "label": "Blood Glucose (mg/dL)",
+                  "value": 264.0,
+                  "shap_value": 0.01542
+                }
+              ]
+            },
+            {
+              "sample_index": 4,
+              "actual_outcome": 1,
+              "predicted_probability": 0.748,
+              "base_value": 0.49962,
+              "top_contributions": [
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 108.0,
+                  "shap_value": 0.13569
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.03303
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 26.0,
+                  "shap_value": 0.02668
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 12.0,
+                  "shap_value": -0.02389
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 14.9,
+                  "shap_value": 0.02365
+                },
+                {
+                  "feature": "first_bicarbonate",
+                  "label": "Bicarbonate (mEq/L)",
+                  "value": 16.0,
+                  "shap_value": 0.0195
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 43.8,
+                  "shap_value": 0.01744
+                },
+                {
+                  "feature": "first_wbc",
+                  "label": "White Blood Cells (K/uL)",
+                  "value": 16.2,
+                  "shap_value": 0.01007
+                }
+              ]
+            },
+            {
+              "sample_index": 5,
+              "actual_outcome": 1,
+              "predicted_probability": 0.6194,
+              "base_value": 0.49962,
+              "top_contributions": [
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 105.0,
+                  "shap_value": 0.0952
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.04636
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 12.0,
+                  "shap_value": -0.02865
+                },
+                {
+                  "feature": "first_hematocrit",
+                  "label": "Hematocrit (%)",
+                  "value": 38.9,
+                  "shap_value": 0.02305
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 13.64,
+                  "shap_value": -0.02273
+                },
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 3.0,
+                  "shap_value": -0.02256
+                },
+                {
+                  "feature": "anchor_age",
+                  "label": "Age (years)",
+                  "value": 78.0,
+                  "shap_value": 0.01557
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 13.1,
+                  "shap_value": 0.01392
+                }
+              ]
+            }
+          ]
+        },
+        "xgboost": {
+          "global_importance": [
+            {
+              "feature": "first_chloride",
+              "label": "Chloride (mEq/L)",
+              "mean_abs_shap": 0.54702
+            },
+            {
+              "feature": "is_emergency_admit",
+              "label": "Emergency / Urgent Admission",
+              "mean_abs_shap": 0.36088
+            },
+            {
+              "feature": "early_lab_count",
+              "label": "First-24h Lab Tests Ordered",
+              "mean_abs_shap": 0.34769
+            },
+            {
+              "feature": "bun_creatinine_ratio",
+              "label": "BUN / Creatinine Ratio",
+              "mean_abs_shap": 0.32461
+            },
+            {
+              "feature": "first_glucose",
+              "label": "Blood Glucose (mg/dL)",
+              "mean_abs_shap": 0.24832
+            },
+            {
+              "feature": "first_bicarbonate",
+              "label": "Bicarbonate (mEq/L)",
+              "mean_abs_shap": 0.16517
+            },
+            {
+              "feature": "first_hemoglobin",
+              "label": "Hemoglobin (g/dL)",
+              "mean_abs_shap": 0.13532
+            },
+            {
+              "feature": "first_creatinine",
+              "label": "Serum Creatinine (mg/dL)",
+              "mean_abs_shap": 0.0699
+            },
+            {
+              "feature": "anchor_age",
+              "label": "Age (years)",
+              "mean_abs_shap": 0.04391
+            },
+            {
+              "feature": "first_anion_gap",
+              "label": "Anion Gap (mEq/L)",
+              "mean_abs_shap": 0.03983
+            },
+            {
+              "feature": "first_bun",
+              "label": "Blood Urea Nitrogen (mg/dL)",
+              "mean_abs_shap": 0.0245
+            },
+            {
+              "feature": "first_potassium",
+              "label": "Potassium (mEq/L)",
+              "mean_abs_shap": 0.02326
+            },
+            {
+              "feature": "early_abnormal_lab_count",
+              "label": "First-24h Abnormal Lab Flags",
+              "mean_abs_shap": 0.0228
+            },
+            {
+              "feature": "first_platelets",
+              "label": "Platelets (K/uL)",
+              "mean_abs_shap": 0.0204
+            },
+            {
+              "feature": "first_hematocrit",
+              "label": "Hematocrit (%)",
+              "mean_abs_shap": 0.01848
+            },
+            {
+              "feature": "abnormal_lab_ratio",
+              "label": "Abnormal Lab Ratio (First 24h)",
+              "mean_abs_shap": 0.01159
+            },
+            {
+              "feature": "first_wbc",
+              "label": "White Blood Cells (K/uL)",
+              "mean_abs_shap": 0.00928
+            },
+            {
+              "feature": "first_sodium",
+              "label": "Sodium (mEq/L)",
+              "mean_abs_shap": 0.00398
+            },
+            {
+              "feature": "gender_male",
+              "label": "Male Sex (1=M, 0=F)",
+              "mean_abs_shap": 0.0
+            },
+            {
+              "feature": "ed_visit_flag",
+              "label": "ED Registration Flag",
+              "mean_abs_shap": 0.0
+            }
+          ],
+          "additivity_max_error": 5.4e-07,
+          "additivity_verified": true,
+          "sample_explanations": [
+            {
+              "sample_index": 1,
+              "actual_outcome": 0,
+              "predicted_probability": 0.2046,
+              "base_value": -0.00317,
+              "top_contributions": [
+                {
+                  "feature": "first_glucose",
+                  "label": "Blood Glucose (mg/dL)",
+                  "value": 58.0,
+                  "shap_value": -0.98943
+                },
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 103.0,
+                  "shap_value": -0.33912
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 13.33,
+                  "shap_value": -0.33881
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.25906
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 24.0,
+                  "shap_value": 0.1379
+                },
+                {
+                  "feature": "first_platelets",
+                  "label": "Platelets (K/uL)",
+                  "value": 400.0,
+                  "shap_value": -0.12111
+                },
+                {
+                  "feature": "anchor_age",
+                  "label": "Age (years)",
+                  "value": 79.0,
+                  "shap_value": 0.11191
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 6.1,
+                  "shap_value": -0.10973
+                }
+              ]
+            },
+            {
+              "sample_index": 2,
+              "actual_outcome": 1,
+              "predicted_probability": 0.6257,
+              "base_value": -0.00317,
+              "top_contributions": [
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.39508
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 12.0,
+                  "shap_value": -0.37649
+                },
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 102.0,
+                  "shap_value": -0.33774
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 20.0,
+                  "shap_value": 0.30497
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 12.4,
+                  "shap_value": 0.17136
+                },
+                {
+                  "feature": "first_glucose",
+                  "label": "Blood Glucose (mg/dL)",
+                  "value": 113.0,
+                  "shap_value": 0.10472
+                },
+                {
+                  "feature": "anchor_age",
+                  "label": "Age (years)",
+                  "value": 82.0,
+                  "shap_value": 0.09844
+                },
+                {
+                  "feature": "first_bicarbonate",
+                  "label": "Bicarbonate (mEq/L)",
+                  "value": 23.0,
+                  "shap_value": 0.08716
+                }
+              ]
+            },
+            {
+              "sample_index": 3,
+              "actual_outcome": 1,
+              "predicted_probability": 0.7934,
+              "base_value": -0.00317,
+              "top_contributions": [
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 38.0,
+                  "shap_value": 0.43522
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 21.43,
+                  "shap_value": 0.29744
+                },
+                {
+                  "feature": "first_anion_gap",
+                  "label": "Anion Gap (mEq/L)",
+                  "value": 23.0,
+                  "shap_value": 0.27804
+                },
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 96.0,
+                  "shap_value": -0.25965
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.25318
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 14.0,
+                  "shap_value": 0.22041
+                },
+                {
+                  "feature": "first_glucose",
+                  "label": "Blood Glucose (mg/dL)",
+                  "value": 264.0,
+                  "shap_value": -0.19737
+                },
+                {
+                  "feature": "early_abnormal_lab_count",
+                  "label": "First-24h Abnormal Lab Flags",
+                  "value": 24.0,
+                  "shap_value": 0.12576
+                }
+              ]
+            },
+            {
+              "sample_index": 4,
+              "actual_outcome": 1,
+              "predicted_probability": 0.8343,
+              "base_value": -0.00317,
+              "top_contributions": [
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 108.0,
+                  "shap_value": 1.06644
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.29177
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 12.0,
+                  "shap_value": -0.26742
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 14.9,
+                  "shap_value": 0.1645
+                },
+                {
+                  "feature": "first_bicarbonate",
+                  "label": "Bicarbonate (mEq/L)",
+                  "value": 16.0,
+                  "shap_value": 0.1484
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 26.0,
+                  "shap_value": 0.11895
+                },
+                {
+                  "feature": "first_glucose",
+                  "label": "Blood Glucose (mg/dL)",
+                  "value": 117.0,
+                  "shap_value": 0.07841
+                },
+                {
+                  "feature": "first_anion_gap",
+                  "label": "Anion Gap (mEq/L)",
+                  "value": 21.0,
+                  "shap_value": -0.0428
+                }
+              ]
+            },
+            {
+              "sample_index": 5,
+              "actual_outcome": 1,
+              "predicted_probability": 0.814,
+              "base_value": -0.00317,
+              "top_contributions": [
+                {
+                  "feature": "first_chloride",
+                  "label": "Chloride (mEq/L)",
+                  "value": 105.0,
+                  "shap_value": 1.04189
+                },
+                {
+                  "feature": "is_emergency_admit",
+                  "label": "Emergency / Urgent Admission",
+                  "value": 1.0,
+                  "shap_value": 0.32757
+                },
+                {
+                  "feature": "early_lab_count",
+                  "label": "First-24h Lab Tests Ordered",
+                  "value": 12.0,
+                  "shap_value": -0.17198
+                },
+                {
+                  "feature": "bun_creatinine_ratio",
+                  "label": "BUN / Creatinine Ratio",
+                  "value": 13.64,
+                  "shap_value": -0.16972
+                },
+                {
+                  "feature": "first_bicarbonate",
+                  "label": "Bicarbonate (mEq/L)",
+                  "value": 26.0,
+                  "shap_value": 0.1444
+                },
+                {
+                  "feature": "first_hemoglobin",
+                  "label": "Hemoglobin (g/dL)",
+                  "value": 13.1,
+                  "shap_value": 0.11546
+                },
+                {
+                  "feature": "anchor_age",
+                  "label": "Age (years)",
+                  "value": 78.0,
+                  "shap_value": 0.11191
+                },
+                {
+                  "feature": "first_glucose",
+                  "label": "Blood Glucose (mg/dL)",
+                  "value": 121.0,
+                  "shap_value": 0.09744
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "model_comparison_top_features": {
+        "logistic_regression": [
+          {
+            "feature": "first_chloride",
+            "label": "Chloride (mEq/L)",
+            "mean_abs_shap": 1.34962
+          },
+          {
+            "feature": "bun_creatinine_ratio",
+            "label": "BUN / Creatinine Ratio",
+            "mean_abs_shap": 1.034
+          },
+          {
+            "feature": "is_emergency_admit",
+            "label": "Emergency / Urgent Admission",
+            "mean_abs_shap": 0.67393
+          },
+          {
+            "feature": "first_hemoglobin",
+            "label": "Hemoglobin (g/dL)",
+            "mean_abs_shap": 0.67381
+          },
+          {
+            "feature": "first_bun",
+            "label": "Blood Urea Nitrogen (mg/dL)",
+            "mean_abs_shap": 0.57926
+          },
+          {
+            "feature": "first_anion_gap",
+            "label": "Anion Gap (mEq/L)",
+            "mean_abs_shap": 0.57134
+          }
+        ],
+        "random_forest": [
+          {
+            "feature": "first_chloride",
+            "label": "Chloride (mEq/L)",
+            "mean_abs_shap": 0.06355
+          },
+          {
+            "feature": "early_lab_count",
+            "label": "First-24h Lab Tests Ordered",
+            "mean_abs_shap": 0.04383
+          },
+          {
+            "feature": "is_emergency_admit",
+            "label": "Emergency / Urgent Admission",
+            "mean_abs_shap": 0.03889
+          },
+          {
+            "feature": "bun_creatinine_ratio",
+            "label": "BUN / Creatinine Ratio",
+            "mean_abs_shap": 0.03692
+          },
+          {
+            "feature": "early_abnormal_lab_count",
+            "label": "First-24h Abnormal Lab Flags",
+            "mean_abs_shap": 0.02184
+          },
+          {
+            "feature": "first_glucose",
+            "label": "Blood Glucose (mg/dL)",
+            "mean_abs_shap": 0.01956
+          }
+        ],
+        "xgboost": [
+          {
+            "feature": "first_chloride",
+            "label": "Chloride (mEq/L)",
+            "mean_abs_shap": 0.54702
+          },
+          {
+            "feature": "is_emergency_admit",
+            "label": "Emergency / Urgent Admission",
+            "mean_abs_shap": 0.36088
+          },
+          {
+            "feature": "early_lab_count",
+            "label": "First-24h Lab Tests Ordered",
+            "mean_abs_shap": 0.34769
+          },
+          {
+            "feature": "bun_creatinine_ratio",
+            "label": "BUN / Creatinine Ratio",
+            "mean_abs_shap": 0.32461
+          },
+          {
+            "feature": "first_glucose",
+            "label": "Blood Glucose (mg/dL)",
+            "mean_abs_shap": 0.24832
+          },
+          {
+            "feature": "first_bicarbonate",
+            "label": "Bicarbonate (mEq/L)",
+            "mean_abs_shap": 0.16517
+          }
+        ]
+      }
+    }
+  }
+}

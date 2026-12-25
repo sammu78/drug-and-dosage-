@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+
+# Environment & Secrets
+.env
+backend/.env
+*.key
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Large / Sensitive Data & Generated Artifacts (keep structure, avoid leaking raw EHR)
+mimic-iv-clinical-database-demo-2.2/
+/data/
+backend/data/raw/*
+!backend/data/raw/.gitkeep
+backend/data/processed/
+backend/data/vector_store/
+backend/data/models/
+*.db
+*.sqlite3
+*.mp4
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

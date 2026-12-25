@@ -1,0 +1,2869 @@
+{
+  "dataset_path": "C:\\Users\\Sameer\\OneDrive\\Desktop\\final\\mimic-iv-clinical-database-demo-2.2",
+  "total_tables_found": 32,
+  "tables": [
+    {
+      "full_name": "root.demo_subject_id",
+      "module": "root",
+      "table": "demo_subject_id",
+      "format": "csv",
+      "file_size_bytes": 911,
+      "description": "Authorized MIMIC-IV auxiliary/reference table.",
+      "rows": 100,
+      "columns_count": 1,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.admissions",
+      "module": "hosp",
+      "table": "admissions",
+      "format": "csv.gz",
+      "file_size_bytes": 11072,
+      "description": "Hospital inpatient admissions (admittime, dischtime, admission_type, hospital_expire_flag).",
+      "rows": 275,
+      "columns_count": 16,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 275
+        },
+        {
+          "name": "admittime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 275
+        },
+        {
+          "name": "dischtime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 275
+        },
+        {
+          "name": "deathtime",
+          "dtype": "object",
+          "missing_count": 260,
+          "missing_pct": 94.55,
+          "n_unique": 15
+        },
+        {
+          "name": "admission_type",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 9
+        },
+        {
+          "name": "admit_provider_id",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 170
+        },
+        {
+          "name": "admission_location",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 10
+        },
+        {
+          "name": "discharge_location",
+          "dtype": "object",
+          "missing_count": 42,
+          "missing_pct": 15.27,
+          "n_unique": 10
+        },
+        {
+          "name": "insurance",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 3
+        },
+        {
+          "name": "language",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        },
+        {
+          "name": "marital_status",
+          "dtype": "object",
+          "missing_count": 12,
+          "missing_pct": 4.36,
+          "n_unique": 4
+        },
+        {
+          "name": "race",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 14
+        },
+        {
+          "name": "edregtime",
+          "dtype": "object",
+          "missing_count": 93,
+          "missing_pct": 33.82,
+          "n_unique": 181
+        },
+        {
+          "name": "edouttime",
+          "dtype": "object",
+          "missing_count": 93,
+          "missing_pct": 33.82,
+          "n_unique": 181
+        },
+        {
+          "name": "hospital_expire_flag",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.d_hcpcs",
+      "module": "hosp",
+      "table": "d_hcpcs",
+      "format": "csv.gz",
+      "file_size_bytes": 510070,
+      "description": "Authorized MIMIC-IV auxiliary/reference table.",
+      "rows": 89200,
+      "columns_count": 4,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "code",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 89200
+        },
+        {
+          "name": "category",
+          "dtype": "float64",
+          "missing_count": 6844,
+          "missing_pct": 7.67,
+          "n_unique": 3
+        },
+        {
+          "name": "long_description",
+          "dtype": "object",
+          "missing_count": 82400,
+          "missing_pct": 92.38,
+          "n_unique": 6674
+        },
+        {
+          "name": "short_description",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 6811
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.d_icd_diagnoses",
+      "module": "hosp",
+      "table": "d_icd_diagnoses",
+      "format": "csv.gz",
+      "file_size_bytes": 1813533,
+      "description": "Reference dictionary mapping ICD codes to clinical diagnosis titles.",
+      "rows": 109775,
+      "columns_count": 3,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "icd_code",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 109282
+        },
+        {
+          "name": "icd_version",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        },
+        {
+          "name": "long_title",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 106327
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.d_icd_procedures",
+      "module": "hosp",
+      "table": "d_icd_procedures",
+      "format": "csv.gz",
+      "file_size_bytes": 1082613,
+      "description": "Reference dictionary for ICD procedure descriptions.",
+      "rows": 85257,
+      "columns_count": 3,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "icd_code",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 85251
+        },
+        {
+          "name": "icd_version",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        },
+        {
+          "name": "long_title",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 85256
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.d_labitems",
+      "module": "hosp",
+      "table": "d_labitems",
+      "format": "csv.gz",
+      "file_size_bytes": 13520,
+      "description": "Laboratory item reference dictionary (itemid -> label, fluid, category).",
+      "rows": 1622,
+      "columns_count": 4,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "itemid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1622
+        },
+        {
+          "name": "label",
+          "dtype": "object",
+          "missing_count": 3,
+          "missing_pct": 0.18,
+          "n_unique": 1170
+        },
+        {
+          "name": "fluid",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 12
+        },
+        {
+          "name": "category",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 3
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.diagnoses_icd",
+      "module": "hosp",
+      "table": "diagnoses_icd",
+      "format": "csv.gz",
+      "file_size_bytes": 24198,
+      "description": "ICD-9/ICD-10 billed diagnosis codes assigned per admission.",
+      "rows": 4506,
+      "columns_count": 5,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 275
+        },
+        {
+          "name": "seq_num",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 39
+        },
+        {
+          "name": "icd_code",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1472
+        },
+        {
+          "name": "icd_version",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.drgcodes",
+      "module": "hosp",
+      "table": "drgcodes",
+      "format": "csv.gz",
+      "file_size_bytes": 7459,
+      "description": "Authorized MIMIC-IV auxiliary/reference table.",
+      "rows": 454,
+      "columns_count": 7,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 233
+        },
+        {
+          "name": "drg_type",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        },
+        {
+          "name": "drg_code",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 240
+        },
+        {
+          "name": "description",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 259
+        },
+        {
+          "name": "drg_severity",
+          "dtype": "float64",
+          "missing_count": 233,
+          "missing_pct": 51.32,
+          "n_unique": 4
+        },
+        {
+          "name": "drg_mortality",
+          "dtype": "float64",
+          "missing_count": 233,
+          "missing_pct": 51.32,
+          "n_unique": 4
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.emar",
+      "module": "hosp",
+      "table": "emar",
+      "format": "csv.gz",
+      "file_size_bytes": 734347,
+      "description": "Electronic Medication Administration Record events.",
+      "rows": 35835,
+      "columns_count": 12,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 65
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "float64",
+          "missing_count": 1006,
+          "missing_pct": 2.81,
+          "n_unique": 181
+        },
+        {
+          "name": "emar_id",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 35835
+        },
+        {
+          "name": "emar_seq",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 3918
+        },
+        {
+          "name": "poe_id",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 7966
+        },
+        {
+          "name": "pharmacy_id",
+          "dtype": "float64",
+          "missing_count": 6463,
+          "missing_pct": 18.04,
+          "n_unique": 6376
+        },
+        {
+          "name": "enter_provider_id",
+          "dtype": "object",
+          "missing_count": 32895,
+          "missing_pct": 91.8,
+          "n_unique": 176
+        },
+        {
+          "name": "charttime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 18540
+        },
+        {
+          "name": "medication",
+          "dtype": "object",
+          "missing_count": 1576,
+          "missing_pct": 4.4,
+          "n_unique": 470
+        },
+        {
+          "name": "event_txt",
+          "dtype": "object",
+          "missing_count": 311,
+          "missing_pct": 0.87,
+          "n_unique": 43
+        },
+        {
+          "name": "scheduletime",
+          "dtype": "object",
+          "missing_count": 13,
+          "missing_pct": 0.04,
+          "n_unique": 18534
+        },
+        {
+          "name": "storetime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 17702
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.emar_detail",
+      "module": "hosp",
+      "table": "emar_detail",
+      "format": "csv.gz",
+      "file_size_bytes": 692290,
+      "description": "Detailed medication administration dose given and administration site/notes.",
+      "rows": 72018,
+      "columns_count": 33,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 65
+        },
+        {
+          "name": "emar_id",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 35835
+        },
+        {
+          "name": "emar_seq",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 3918
+        },
+        {
+          "name": "parent_field_ordinal",
+          "dtype": "float64",
+          "missing_count": 35835,
+          "missing_pct": 49.76,
+          "n_unique": 12
+        },
+        {
+          "name": "administration_type",
+          "dtype": "object",
+          "missing_count": 36190,
+          "missing_pct": 50.25,
+          "n_unique": 20
+        },
+        {
+          "name": "pharmacy_id",
+          "dtype": "float64",
+          "missing_count": 37230,
+          "missing_pct": 51.7,
+          "n_unique": 6412
+        },
+        {
+          "name": "barcode_type",
+          "dtype": "object",
+          "missing_count": 37280,
+          "missing_pct": 51.76,
+          "n_unique": 5
+        },
+        {
+          "name": "reason_for_no_barcode",
+          "dtype": "object",
+          "missing_count": 70615,
+          "missing_pct": 98.05,
+          "n_unique": 43
+        },
+        {
+          "name": "complete_dose_not_given",
+          "dtype": "object",
+          "missing_count": 57248,
+          "missing_pct": 79.49,
+          "n_unique": 2
+        },
+        {
+          "name": "dose_due",
+          "dtype": "object",
+          "missing_count": 38200,
+          "missing_pct": 53.04,
+          "n_unique": 253
+        },
+        {
+          "name": "dose_due_unit",
+          "dtype": "object",
+          "missing_count": 36665,
+          "missing_pct": 50.91,
+          "n_unique": 50
+        },
+        {
+          "name": "dose_given",
+          "dtype": "object",
+          "missing_count": 39363,
+          "missing_pct": 54.66,
+          "n_unique": 143
+        },
+        {
+          "name": "dose_given_unit",
+          "dtype": "object",
+          "missing_count": 38545,
+          "missing_pct": 53.52,
+          "n_unique": 41
+        },
+        {
+          "name": "will_remainder_of_dose_be_given",
+          "dtype": "object",
+          "missing_count": 53366,
+          "missing_pct": 74.1,
+          "n_unique": 2
+        },
+        {
+          "name": "product_amount_given",
+          "dtype": "float64",
+          "missing_count": 41630,
+          "missing_pct": 57.8,
+          "n_unique": 108
+        },
+        {
+          "name": "product_unit",
+          "dtype": "object",
+          "missing_count": 40789,
+          "missing_pct": 56.64,
+          "n_unique": 28
+        },
+        {
+          "name": "product_code",
+          "dtype": "object",
+          "missing_count": 37771,
+          "missing_pct": 52.45,
+          "n_unique": 643
+        },
+        {
+          "name": "product_description",
+          "dtype": "object",
+          "missing_count": 43184,
+          "missing_pct": 59.96,
+          "n_unique": 667
+        },
+        {
+          "name": "product_description_other",
+          "dtype": "object",
+          "missing_count": 68946,
+          "missing_pct": 95.73,
+          "n_unique": 44
+        },
+        {
+          "name": "prior_infusion_rate",
+          "dtype": "float64",
+          "missing_count": 70578,
+          "missing_pct": 98.0,
+          "n_unique": 96
+        },
+        {
+          "name": "infusion_rate",
+          "dtype": "float64",
+          "missing_count": 70211,
+          "missing_pct": 97.49,
+          "n_unique": 104
+        },
+        {
+          "name": "infusion_rate_adjustment",
+          "dtype": "object",
+          "missing_count": 69234,
+          "missing_pct": 96.13,
+          "n_unique": 7
+        },
+        {
+          "name": "infusion_rate_adjustment_amount",
+          "dtype": "float64",
+          "missing_count": 71942,
+          "missing_pct": 99.89,
+          "n_unique": 9
+        },
+        {
+          "name": "infusion_rate_unit",
+          "dtype": "object",
+          "missing_count": 69103,
+          "missing_pct": 95.95,
+          "n_unique": 11
+        },
+        {
+          "name": "route",
+          "dtype": "object",
+          "missing_count": 61407,
+          "missing_pct": 85.27,
+          "n_unique": 5
+        },
+        {
+          "name": "infusion_complete",
+          "dtype": "object",
+          "missing_count": 71627,
+          "missing_pct": 99.46,
+          "n_unique": 2
+        },
+        {
+          "name": "completion_interval",
+          "dtype": "object",
+          "missing_count": 71674,
+          "missing_pct": 99.52,
+          "n_unique": 15
+        },
+        {
+          "name": "new_iv_bag_hung",
+          "dtype": "object",
+          "missing_count": 71558,
+          "missing_pct": 99.36,
+          "n_unique": 1
+        },
+        {
+          "name": "continued_infusion_in_other_location",
+          "dtype": "object",
+          "missing_count": 72004,
+          "missing_pct": 99.98,
+          "n_unique": 1
+        },
+        {
+          "name": "restart_interval",
+          "dtype": "object",
+          "missing_count": 71887,
+          "missing_pct": 99.82,
+          "n_unique": 6
+        },
+        {
+          "name": "side",
+          "dtype": "object",
+          "missing_count": 71839,
+          "missing_pct": 99.75,
+          "n_unique": 3
+        },
+        {
+          "name": "site",
+          "dtype": "object",
+          "missing_count": 71839,
+          "missing_pct": 99.75,
+          "n_unique": 41
+        },
+        {
+          "name": "non_formulary_visual_verification",
+          "dtype": "object",
+          "missing_count": 71910,
+          "missing_pct": 99.85,
+          "n_unique": 1
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.hcpcsevents",
+      "module": "hosp",
+      "table": "hcpcsevents",
+      "format": "csv.gz",
+      "file_size_bytes": 963,
+      "description": "Authorized MIMIC-IV auxiliary/reference table.",
+      "rows": 61,
+      "columns_count": 6,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 18
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 41
+        },
+        {
+          "name": "chartdate",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 42
+        },
+        {
+          "name": "hcpcs_cd",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 19
+        },
+        {
+          "name": "seq_num",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 4
+        },
+        {
+          "name": "short_description",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 11
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.labevents",
+      "module": "hosp",
+      "table": "labevents",
+      "format": "csv.gz",
+      "file_size_bytes": 1963979,
+      "description": "Timestamped laboratory measurements and reference flags.",
+      "rows": 107727,
+      "columns_count": 16,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "labevent_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 107727
+        },
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "float64",
+          "missing_count": 28420,
+          "missing_pct": 26.38,
+          "n_unique": 252
+        },
+        {
+          "name": "specimen_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 11122
+        },
+        {
+          "name": "itemid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 498
+        },
+        {
+          "name": "order_provider_id",
+          "dtype": "object",
+          "missing_count": 90897,
+          "missing_pct": 84.38,
+          "n_unique": 151
+        },
+        {
+          "name": "charttime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 5864
+        },
+        {
+          "name": "storetime",
+          "dtype": "object",
+          "missing_count": 992,
+          "missing_pct": 0.92,
+          "n_unique": 14573
+        },
+        {
+          "name": "value",
+          "dtype": "object",
+          "missing_count": 9588,
+          "missing_pct": 8.9,
+          "n_unique": 3107
+        },
+        {
+          "name": "valuenum",
+          "dtype": "float64",
+          "missing_count": 12481,
+          "missing_pct": 11.59,
+          "n_unique": 3032
+        },
+        {
+          "name": "valueuom",
+          "dtype": "object",
+          "missing_count": 16203,
+          "missing_pct": 15.04,
+          "n_unique": 49
+        },
+        {
+          "name": "ref_range_lower",
+          "dtype": "float64",
+          "missing_count": 18728,
+          "missing_pct": 17.38,
+          "n_unique": 95
+        },
+        {
+          "name": "ref_range_upper",
+          "dtype": "float64",
+          "missing_count": 18728,
+          "missing_pct": 17.38,
+          "n_unique": 134
+        },
+        {
+          "name": "flag",
+          "dtype": "object",
+          "missing_count": 67452,
+          "missing_pct": 62.61,
+          "n_unique": 1
+        },
+        {
+          "name": "priority",
+          "dtype": "object",
+          "missing_count": 9329,
+          "missing_pct": 8.66,
+          "n_unique": 2
+        },
+        {
+          "name": "comments",
+          "dtype": "object",
+          "missing_count": 89273,
+          "missing_pct": 82.87,
+          "n_unique": 736
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.microbiologyevents",
+      "module": "hosp",
+      "table": "microbiologyevents",
+      "format": "csv.gz",
+      "file_size_bytes": 80991,
+      "description": "Microbiology culture tests and antibiotic susceptibility records.",
+      "rows": 2899,
+      "columns_count": 25,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "microevent_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2899
+        },
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 97
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "float64",
+          "missing_count": 971,
+          "missing_pct": 33.49,
+          "n_unique": 171
+        },
+        {
+          "name": "micro_specimen_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1336
+        },
+        {
+          "name": "order_provider_id",
+          "dtype": "object",
+          "missing_count": 2596,
+          "missing_pct": 89.55,
+          "n_unique": 44
+        },
+        {
+          "name": "chartdate",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 701
+        },
+        {
+          "name": "charttime",
+          "dtype": "object",
+          "missing_count": 183,
+          "missing_pct": 6.31,
+          "n_unique": 1136
+        },
+        {
+          "name": "spec_itemid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 40
+        },
+        {
+          "name": "spec_type_desc",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 35
+        },
+        {
+          "name": "test_seq",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 10
+        },
+        {
+          "name": "storedate",
+          "dtype": "object",
+          "missing_count": 16,
+          "missing_pct": 0.55,
+          "n_unique": 1150
+        },
+        {
+          "name": "storetime",
+          "dtype": "object",
+          "missing_count": 16,
+          "missing_pct": 0.55,
+          "n_unique": 1676
+        },
+        {
+          "name": "test_itemid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 71
+        },
+        {
+          "name": "test_name",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 71
+        },
+        {
+          "name": "org_itemid",
+          "dtype": "float64",
+          "missing_count": 1641,
+          "missing_pct": 56.61,
+          "n_unique": 59
+        },
+        {
+          "name": "org_name",
+          "dtype": "object",
+          "missing_count": 1641,
+          "missing_pct": 56.61,
+          "n_unique": 59
+        },
+        {
+          "name": "isolate_num",
+          "dtype": "float64",
+          "missing_count": 1641,
+          "missing_pct": 56.61,
+          "n_unique": 2
+        },
+        {
+          "name": "quantity",
+          "dtype": "float64",
+          "missing_count": 2899,
+          "missing_pct": 100.0,
+          "n_unique": 0
+        },
+        {
+          "name": "ab_itemid",
+          "dtype": "float64",
+          "missing_count": 1863,
+          "missing_pct": 64.26,
+          "n_unique": 25
+        },
+        {
+          "name": "ab_name",
+          "dtype": "object",
+          "missing_count": 1863,
+          "missing_pct": 64.26,
+          "n_unique": 25
+        },
+        {
+          "name": "dilution_text",
+          "dtype": "object",
+          "missing_count": 1900,
+          "missing_pct": 65.54,
+          "n_unique": 29
+        },
+        {
+          "name": "dilution_comparison",
+          "dtype": "object",
+          "missing_count": 1901,
+          "missing_pct": 65.57,
+          "n_unique": 3
+        },
+        {
+          "name": "dilution_value",
+          "dtype": "float64",
+          "missing_count": 1901,
+          "missing_pct": 65.57,
+          "n_unique": 13
+        },
+        {
+          "name": "interpretation",
+          "dtype": "object",
+          "missing_count": 1863,
+          "missing_pct": 64.26,
+          "n_unique": 3
+        },
+        {
+          "name": "comments",
+          "dtype": "object",
+          "missing_count": 811,
+          "missing_pct": 27.98,
+          "n_unique": 121
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.omr",
+      "module": "hosp",
+      "table": "omr",
+      "format": "csv.gz",
+      "file_size_bytes": 17339,
+      "description": "Authorized MIMIC-IV auxiliary/reference table.",
+      "rows": 2964,
+      "columns_count": 5,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 79
+        },
+        {
+          "name": "chartdate",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 945
+        },
+        {
+          "name": "seq_num",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 27
+        },
+        {
+          "name": "result_name",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 8
+        },
+        {
+          "name": "result_value",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1427
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.patients",
+      "module": "hosp",
+      "table": "patients",
+      "format": "csv.gz",
+      "file_size_bytes": 1083,
+      "description": "Core patient demographics (de-identified anchor age, gender, date of death).",
+      "rows": 100,
+      "columns_count": 6,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "gender",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        },
+        {
+          "name": "anchor_age",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 50
+        },
+        {
+          "name": "anchor_year",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 62
+        },
+        {
+          "name": "anchor_year_group",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        },
+        {
+          "name": "dod",
+          "dtype": "object",
+          "missing_count": 69,
+          "missing_pct": 69.0,
+          "n_unique": 31
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.pharmacy",
+      "module": "hosp",
+      "table": "pharmacy",
+      "format": "csv.gz",
+      "file_size_bytes": 503956,
+      "description": "Pharmacy dispensing and medication frequency/dosing metadata.",
+      "rows": 15306,
+      "columns_count": 27,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 250
+        },
+        {
+          "name": "pharmacy_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 15306
+        },
+        {
+          "name": "poe_id",
+          "dtype": "object",
+          "missing_count": 86,
+          "missing_pct": 0.56,
+          "n_unique": 13470
+        },
+        {
+          "name": "starttime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 6856
+        },
+        {
+          "name": "stoptime",
+          "dtype": "object",
+          "missing_count": 81,
+          "missing_pct": 0.53,
+          "n_unique": 4976
+        },
+        {
+          "name": "medication",
+          "dtype": "object",
+          "missing_count": 1013,
+          "missing_pct": 6.62,
+          "n_unique": 583
+        },
+        {
+          "name": "proc_type",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 6
+        },
+        {
+          "name": "status",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 5
+        },
+        {
+          "name": "entertime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 8440
+        },
+        {
+          "name": "verifiedtime",
+          "dtype": "object",
+          "missing_count": 6,
+          "missing_pct": 0.04,
+          "n_unique": 8436
+        },
+        {
+          "name": "route",
+          "dtype": "object",
+          "missing_count": 87,
+          "missing_pct": 0.57,
+          "n_unique": 34
+        },
+        {
+          "name": "frequency",
+          "dtype": "object",
+          "missing_count": 87,
+          "missing_pct": 0.57,
+          "n_unique": 85
+        },
+        {
+          "name": "disp_sched",
+          "dtype": "object",
+          "missing_count": 6397,
+          "missing_pct": 41.79,
+          "n_unique": 164
+        },
+        {
+          "name": "infusion_type",
+          "dtype": "object",
+          "missing_count": 14272,
+          "missing_pct": 93.24,
+          "n_unique": 4
+        },
+        {
+          "name": "sliding_scale",
+          "dtype": "object",
+          "missing_count": 13266,
+          "missing_pct": 86.67,
+          "n_unique": 2
+        },
+        {
+          "name": "lockout_interval",
+          "dtype": "float64",
+          "missing_count": 15054,
+          "missing_pct": 98.35,
+          "n_unique": 6
+        },
+        {
+          "name": "basal_rate",
+          "dtype": "float64",
+          "missing_count": 15053,
+          "missing_pct": 98.35,
+          "n_unique": 9
+        },
+        {
+          "name": "one_hr_max",
+          "dtype": "float64",
+          "missing_count": 15246,
+          "missing_pct": 99.61,
+          "n_unique": 13
+        },
+        {
+          "name": "doses_per_24_hrs",
+          "dtype": "float64",
+          "missing_count": 6040,
+          "missing_pct": 39.46,
+          "n_unique": 9
+        },
+        {
+          "name": "duration",
+          "dtype": "float64",
+          "missing_count": 11297,
+          "missing_pct": 73.81,
+          "n_unique": 61
+        },
+        {
+          "name": "duration_interval",
+          "dtype": "object",
+          "missing_count": 87,
+          "missing_pct": 0.57,
+          "n_unique": 5
+        },
+        {
+          "name": "expiration_value",
+          "dtype": "float64",
+          "missing_count": 2292,
+          "missing_pct": 14.97,
+          "n_unique": 6
+        },
+        {
+          "name": "expiration_unit",
+          "dtype": "object",
+          "missing_count": 102,
+          "missing_pct": 0.67,
+          "n_unique": 3
+        },
+        {
+          "name": "expirationdate",
+          "dtype": "float64",
+          "missing_count": 15306,
+          "missing_pct": 100.0,
+          "n_unique": 0
+        },
+        {
+          "name": "dispensation",
+          "dtype": "object",
+          "missing_count": 90,
+          "missing_pct": 0.59,
+          "n_unique": 11
+        },
+        {
+          "name": "fill_quantity",
+          "dtype": "float64",
+          "missing_count": 15306,
+          "missing_pct": 100.0,
+          "n_unique": 0
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.poe",
+      "module": "hosp",
+      "table": "poe",
+      "format": "csv.gz",
+      "file_size_bytes": 611200,
+      "description": "Authorized MIMIC-IV auxiliary/reference table.",
+      "rows": 45154,
+      "columns_count": 12,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "poe_id",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 45154
+        },
+        {
+          "name": "poe_seq",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 3194
+        },
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 272
+        },
+        {
+          "name": "ordertime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 21046
+        },
+        {
+          "name": "order_type",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 15
+        },
+        {
+          "name": "order_subtype",
+          "dtype": "object",
+          "missing_count": 28795,
+          "missing_pct": 63.77,
+          "n_unique": 78
+        },
+        {
+          "name": "transaction_type",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 4
+        },
+        {
+          "name": "discontinue_of_poe_id",
+          "dtype": "object",
+          "missing_count": 34644,
+          "missing_pct": 76.72,
+          "n_unique": 10483
+        },
+        {
+          "name": "discontinued_by_poe_id",
+          "dtype": "object",
+          "missing_count": 34695,
+          "missing_pct": 76.84,
+          "n_unique": 10459
+        },
+        {
+          "name": "order_provider_id",
+          "dtype": "object",
+          "missing_count": 792,
+          "missing_pct": 1.75,
+          "n_unique": 1357
+        },
+        {
+          "name": "order_status",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.poe_detail",
+      "module": "hosp",
+      "table": "poe_detail",
+      "format": "csv.gz",
+      "file_size_bytes": 26574,
+      "description": "Authorized MIMIC-IV auxiliary/reference table.",
+      "rows": 3795,
+      "columns_count": 5,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "poe_id",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2691
+        },
+        {
+          "name": "poe_seq",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1247
+        },
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "field_name",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 11
+        },
+        {
+          "name": "field_value",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 59
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.prescriptions",
+      "module": "hosp",
+      "table": "prescriptions",
+      "format": "csv.gz",
+      "file_size_bytes": 606447,
+      "description": "Medication orders (drug, formulary_drug_cd, dose_val_rx, dose_unit_rx, route, starttime, stoptime).",
+      "rows": 18087,
+      "columns_count": 21,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 250
+        },
+        {
+          "name": "pharmacy_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 15225
+        },
+        {
+          "name": "poe_id",
+          "dtype": "object",
+          "missing_count": 118,
+          "missing_pct": 0.65,
+          "n_unique": 13389
+        },
+        {
+          "name": "poe_seq",
+          "dtype": "float64",
+          "missing_count": 118,
+          "missing_pct": 0.65,
+          "n_unique": 2336
+        },
+        {
+          "name": "order_provider_id",
+          "dtype": "object",
+          "missing_count": 94,
+          "missing_pct": 0.52,
+          "n_unique": 1016
+        },
+        {
+          "name": "starttime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 6799
+        },
+        {
+          "name": "stoptime",
+          "dtype": "object",
+          "missing_count": 14,
+          "missing_pct": 0.08,
+          "n_unique": 4973
+        },
+        {
+          "name": "drug_type",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 3
+        },
+        {
+          "name": "drug",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 631
+        },
+        {
+          "name": "formulary_drug_cd",
+          "dtype": "object",
+          "missing_count": 12,
+          "missing_pct": 0.07,
+          "n_unique": 937
+        },
+        {
+          "name": "gsn",
+          "dtype": "object",
+          "missing_count": 2519,
+          "missing_pct": 13.93,
+          "n_unique": 829
+        },
+        {
+          "name": "ndc",
+          "dtype": "float64",
+          "missing_count": 21,
+          "missing_pct": 0.12,
+          "n_unique": 1250
+        },
+        {
+          "name": "prod_strength",
+          "dtype": "object",
+          "missing_count": 9,
+          "missing_pct": 0.05,
+          "n_unique": 662
+        },
+        {
+          "name": "form_rx",
+          "dtype": "object",
+          "missing_count": 18075,
+          "missing_pct": 99.93,
+          "n_unique": 3
+        },
+        {
+          "name": "dose_val_rx",
+          "dtype": "object",
+          "missing_count": 9,
+          "missing_pct": 0.05,
+          "n_unique": 242
+        },
+        {
+          "name": "dose_unit_rx",
+          "dtype": "object",
+          "missing_count": 9,
+          "missing_pct": 0.05,
+          "n_unique": 36
+        },
+        {
+          "name": "form_val_disp",
+          "dtype": "object",
+          "missing_count": 9,
+          "missing_pct": 0.05,
+          "n_unique": 227
+        },
+        {
+          "name": "form_unit_disp",
+          "dtype": "object",
+          "missing_count": 9,
+          "missing_pct": 0.05,
+          "n_unique": 37
+        },
+        {
+          "name": "doses_per_24_hrs",
+          "dtype": "float64",
+          "missing_count": 7383,
+          "missing_pct": 40.82,
+          "n_unique": 9
+        },
+        {
+          "name": "route",
+          "dtype": "object",
+          "missing_count": 6,
+          "missing_pct": 0.03,
+          "n_unique": 34
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.procedures_icd",
+      "module": "hosp",
+      "table": "procedures_icd",
+      "format": "csv.gz",
+      "file_size_bytes": 6602,
+      "description": "ICD procedure codes recorded during hospitalization.",
+      "rows": 722,
+      "columns_count": 6,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 92
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 187
+        },
+        {
+          "name": "seq_num",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 23
+        },
+        {
+          "name": "chartdate",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 385
+        },
+        {
+          "name": "icd_code",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 352
+        },
+        {
+          "name": "icd_version",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.provider",
+      "module": "hosp",
+      "table": "provider",
+      "format": "csv.gz",
+      "file_size_bytes": 151283,
+      "description": "Authorized MIMIC-IV auxiliary/reference table.",
+      "rows": 40508,
+      "columns_count": 1,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "provider_id",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 40508
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.services",
+      "module": "hosp",
+      "table": "services",
+      "format": "csv.gz",
+      "file_size_bytes": 5072,
+      "description": "Authorized MIMIC-IV auxiliary/reference table.",
+      "rows": 319,
+      "columns_count": 5,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 275
+        },
+        {
+          "name": "transfertime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 319
+        },
+        {
+          "name": "prev_service",
+          "dtype": "object",
+          "missing_count": 275,
+          "missing_pct": 86.21,
+          "n_unique": 10
+        },
+        {
+          "name": "curr_service",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 13
+        }
+      ]
+    },
+    {
+      "full_name": "hosp.transfers",
+      "module": "hosp",
+      "table": "transfers",
+      "format": "csv.gz",
+      "file_size_bytes": 23480,
+      "description": "In-hospital unit transfers and careunit movements.",
+      "rows": 1190,
+      "columns_count": 7,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "float64",
+          "missing_count": 54,
+          "missing_pct": 4.54,
+          "n_unique": 275
+        },
+        {
+          "name": "transfer_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1190
+        },
+        {
+          "name": "eventtype",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 4
+        },
+        {
+          "name": "careunit",
+          "dtype": "object",
+          "missing_count": 275,
+          "missing_pct": 23.11,
+          "n_unique": 31
+        },
+        {
+          "name": "intime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1190
+        },
+        {
+          "name": "outtime",
+          "dtype": "object",
+          "missing_count": 275,
+          "missing_pct": 23.11,
+          "n_unique": 915
+        }
+      ]
+    },
+    {
+      "full_name": "icu.caregiver",
+      "module": "icu",
+      "table": "caregiver",
+      "format": "csv.gz",
+      "file_size_bytes": 43441,
+      "description": "Authorized MIMIC-IV auxiliary/reference table.",
+      "rows": 15468,
+      "columns_count": 1,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "caregiver_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 15468
+        }
+      ]
+    },
+    {
+      "full_name": "icu.chartevents",
+      "module": "icu",
+      "table": "chartevents",
+      "format": "csv.gz",
+      "file_size_bytes": 5549389,
+      "description": "High-frequency charted ICU vitals and clinical observations.",
+      "rows": 668862,
+      "columns_count": 11,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 128
+        },
+        {
+          "name": "stay_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 140
+        },
+        {
+          "name": "caregiver_id",
+          "dtype": "float64",
+          "missing_count": 24240,
+          "missing_pct": 3.62,
+          "n_unique": 692
+        },
+        {
+          "name": "charttime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 36303
+        },
+        {
+          "name": "storetime",
+          "dtype": "object",
+          "missing_count": 1159,
+          "missing_pct": 0.17,
+          "n_unique": 53751
+        },
+        {
+          "name": "itemid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1318
+        },
+        {
+          "name": "value",
+          "dtype": "object",
+          "missing_count": 20730,
+          "missing_pct": 3.1,
+          "n_unique": 4241
+        },
+        {
+          "name": "valuenum",
+          "dtype": "float64",
+          "missing_count": 411388,
+          "missing_pct": 61.51,
+          "n_unique": 2458
+        },
+        {
+          "name": "valueuom",
+          "dtype": "object",
+          "missing_count": 506291,
+          "missing_pct": 75.69,
+          "n_unique": 43
+        },
+        {
+          "name": "warning",
+          "dtype": "float64",
+          "missing_count": 1159,
+          "missing_pct": 0.17,
+          "n_unique": 2
+        }
+      ]
+    },
+    {
+      "full_name": "icu.d_items",
+      "module": "icu",
+      "table": "d_items",
+      "format": "csv.gz",
+      "file_size_bytes": 57073,
+      "description": "ICU item dictionary mapping itemid to labels and units.",
+      "rows": 4014,
+      "columns_count": 9,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "itemid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 4014
+        },
+        {
+          "name": "label",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 3888
+        },
+        {
+          "name": "abbreviation",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 3895
+        },
+        {
+          "name": "linksto",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 6
+        },
+        {
+          "name": "category",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 81
+        },
+        {
+          "name": "unitname",
+          "dtype": "object",
+          "missing_count": 2906,
+          "missing_pct": 72.4,
+          "n_unique": 58
+        },
+        {
+          "name": "param_type",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 8
+        },
+        {
+          "name": "lownormalvalue",
+          "dtype": "float64",
+          "missing_count": 3995,
+          "missing_pct": 99.53,
+          "n_unique": 11
+        },
+        {
+          "name": "highnormalvalue",
+          "dtype": "float64",
+          "missing_count": 3992,
+          "missing_pct": 99.45,
+          "n_unique": 14
+        }
+      ]
+    },
+    {
+      "full_name": "icu.datetimeevents",
+      "module": "icu",
+      "table": "datetimeevents",
+      "format": "csv.gz",
+      "file_size_bytes": 119448,
+      "description": "Authorized MIMIC-IV auxiliary/reference table.",
+      "rows": 15280,
+      "columns_count": 10,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 127
+        },
+        {
+          "name": "stay_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 138
+        },
+        {
+          "name": "caregiver_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 381
+        },
+        {
+          "name": "charttime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 4152
+        },
+        {
+          "name": "storetime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 4463
+        },
+        {
+          "name": "itemid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 87
+        },
+        {
+          "name": "value",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1364
+        },
+        {
+          "name": "valueuom",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        },
+        {
+          "name": "warning",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        }
+      ]
+    },
+    {
+      "full_name": "icu.icustays",
+      "module": "icu",
+      "table": "icustays",
+      "format": "csv.gz",
+      "file_size_bytes": 5667,
+      "description": "ICU stay records (intime, outtime, length of stay los, careunit).",
+      "rows": 140,
+      "columns_count": 8,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 128
+        },
+        {
+          "name": "stay_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 140
+        },
+        {
+          "name": "first_careunit",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 9
+        },
+        {
+          "name": "last_careunit",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 9
+        },
+        {
+          "name": "intime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 140
+        },
+        {
+          "name": "outtime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 140
+        },
+        {
+          "name": "los",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 140
+        }
+      ]
+    },
+    {
+      "full_name": "icu.ingredientevents",
+      "module": "icu",
+      "table": "ingredientevents",
+      "format": "csv.gz",
+      "file_size_bytes": 601205,
+      "description": "Authorized MIMIC-IV auxiliary/reference table.",
+      "rows": 25728,
+      "columns_count": 17,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 99
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 127
+        },
+        {
+          "name": "stay_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 138
+        },
+        {
+          "name": "caregiver_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 391
+        },
+        {
+          "name": "starttime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 9565
+        },
+        {
+          "name": "endtime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 9859
+        },
+        {
+          "name": "storetime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 7645
+        },
+        {
+          "name": "itemid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 15
+        },
+        {
+          "name": "amount",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 8292
+        },
+        {
+          "name": "amountuom",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 5
+        },
+        {
+          "name": "rate",
+          "dtype": "float64",
+          "missing_count": 9085,
+          "missing_pct": 35.31,
+          "n_unique": 6689
+        },
+        {
+          "name": "rateuom",
+          "dtype": "object",
+          "missing_count": 9085,
+          "missing_pct": 35.31,
+          "n_unique": 3
+        },
+        {
+          "name": "orderid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 10842
+        },
+        {
+          "name": "linkorderid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 7693
+        },
+        {
+          "name": "statusdescription",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 5
+        },
+        {
+          "name": "originalamount",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1
+        },
+        {
+          "name": "originalrate",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 5463
+        }
+      ]
+    },
+    {
+      "full_name": "icu.inputevents",
+      "module": "icu",
+      "table": "inputevents",
+      "format": "csv.gz",
+      "file_size_bytes": 788253,
+      "description": "Intravenous fluids and continuous infusion administration events.",
+      "rows": 20404,
+      "columns_count": 26,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 99
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 127
+        },
+        {
+          "name": "stay_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 138
+        },
+        {
+          "name": "caregiver_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 397
+        },
+        {
+          "name": "starttime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 11793
+        },
+        {
+          "name": "endtime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 12230
+        },
+        {
+          "name": "storetime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 9514
+        },
+        {
+          "name": "itemid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 159
+        },
+        {
+          "name": "amount",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 9469
+        },
+        {
+          "name": "amountuom",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 9
+        },
+        {
+          "name": "rate",
+          "dtype": "float64",
+          "missing_count": 9366,
+          "missing_pct": 45.9,
+          "n_unique": 7645
+        },
+        {
+          "name": "rateuom",
+          "dtype": "object",
+          "missing_count": 9366,
+          "missing_pct": 45.9,
+          "n_unique": 10
+        },
+        {
+          "name": "orderid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 13948
+        },
+        {
+          "name": "linkorderid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 10799
+        },
+        {
+          "name": "ordercategoryname",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 15
+        },
+        {
+          "name": "secondaryordercategoryname",
+          "dtype": "object",
+          "missing_count": 6260,
+          "missing_pct": 30.68,
+          "n_unique": 4
+        },
+        {
+          "name": "ordercomponenttypedescription",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 3
+        },
+        {
+          "name": "ordercategorydescription",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 5
+        },
+        {
+          "name": "patientweight",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 116
+        },
+        {
+          "name": "totalamount",
+          "dtype": "float64",
+          "missing_count": 3314,
+          "missing_pct": 16.24,
+          "n_unique": 173
+        },
+        {
+          "name": "totalamountuom",
+          "dtype": "object",
+          "missing_count": 3312,
+          "missing_pct": 16.23,
+          "n_unique": 1
+        },
+        {
+          "name": "isopenbag",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        },
+        {
+          "name": "continueinnextdept",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1
+        },
+        {
+          "name": "statusdescription",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 5
+        },
+        {
+          "name": "originalamount",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 6247
+        },
+        {
+          "name": "originalrate",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 4199
+        }
+      ]
+    },
+    {
+      "full_name": "icu.outputevents",
+      "module": "icu",
+      "table": "outputevents",
+      "format": "csv.gz",
+      "file_size_bytes": 96413,
+      "description": "Fluid output measurements during ICU stays.",
+      "rows": 9362,
+      "columns_count": 9,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 126
+        },
+        {
+          "name": "stay_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 137
+        },
+        {
+          "name": "caregiver_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 435
+        },
+        {
+          "name": "charttime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 7898
+        },
+        {
+          "name": "storetime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 7078
+        },
+        {
+          "name": "itemid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 39
+        },
+        {
+          "name": "value",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 208
+        },
+        {
+          "name": "valueuom",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1
+        }
+      ]
+    },
+    {
+      "full_name": "icu.procedureevents",
+      "module": "icu",
+      "table": "procedureevents",
+      "format": "csv.gz",
+      "file_size_bytes": 44817,
+      "description": "Authorized MIMIC-IV auxiliary/reference table.",
+      "rows": 1468,
+      "columns_count": 22,
+      "duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "subject_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 100
+        },
+        {
+          "name": "hadm_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 128
+        },
+        {
+          "name": "stay_id",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 138
+        },
+        {
+          "name": "caregiver_id",
+          "dtype": "float64",
+          "missing_count": 242,
+          "missing_pct": 16.49,
+          "n_unique": 297
+        },
+        {
+          "name": "starttime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1241
+        },
+        {
+          "name": "endtime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1297
+        },
+        {
+          "name": "storetime",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1179
+        },
+        {
+          "name": "itemid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 82
+        },
+        {
+          "name": "value",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 623
+        },
+        {
+          "name": "valueuom",
+          "dtype": "object",
+          "missing_count": 771,
+          "missing_pct": 52.52,
+          "n_unique": 3
+        },
+        {
+          "name": "location",
+          "dtype": "object",
+          "missing_count": 1115,
+          "missing_pct": 75.95,
+          "n_unique": 43
+        },
+        {
+          "name": "locationcategory",
+          "dtype": "object",
+          "missing_count": 1115,
+          "missing_pct": 75.95,
+          "n_unique": 7
+        },
+        {
+          "name": "orderid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1468
+        },
+        {
+          "name": "linkorderid",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1467
+        },
+        {
+          "name": "ordercategoryname",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 12
+        },
+        {
+          "name": "ordercategorydescription",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        },
+        {
+          "name": "patientweight",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 116
+        },
+        {
+          "name": "isopenbag",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        },
+        {
+          "name": "continueinnextdept",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 1
+        },
+        {
+          "name": "statusdescription",
+          "dtype": "object",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 3
+        },
+        {
+          "name": "ORIGINALAMOUNT",
+          "dtype": "float64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 601
+        },
+        {
+          "name": "ORIGINALRATE",
+          "dtype": "int64",
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "n_unique": 2
+        }
+      ]
+    }
+  ],
+  "outcome_summary": {
+    "unique_patients": 100,
+    "total_admissions": 275,
+    "total_icu_stays": 140,
+    "hospital_expire_flag_counts": {
+      "0": 260,
+      "1": 15
+    },
+    "admission_los_days_median": 4.85,
+    "admission_los_days_mean": 6.88,
+    "admission_los_days_p75": 8.77,
+    "prolonged_los_ge_7_days_count": 92,
+    "prolonged_los_lt_7_days_count": 183
+  },
+  "medication_fields_audit": {
+    "prescriptions_columns": [
+      "subject_id",
+      "hadm_id",
+      "pharmacy_id",
+      "poe_id",
+      "poe_seq",
+      "order_provider_id",
+      "starttime",
+      "stoptime",
+      "drug_type",
+      "drug",
+      "formulary_drug_cd",
+      "gsn",
+      "ndc",
+      "prod_strength",
+      "form_rx",
+      "dose_val_rx",
+      "dose_unit_rx",
+      "form_val_disp",
+      "form_unit_disp",
+      "doses_per_24_hrs",
+      "route"
+    ],
+    "prescriptions_row_count": 18087,
+    "unique_drugs_count": 631,
+    "dose_val_rx_non_null": 18078,
+    "dose_unit_rx_non_null": 18078,
+    "route_non_null": 18081,
+    "starttime_non_null": 18087,
+    "stoptime_non_null": 18073
+  }
+}

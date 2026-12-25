@@ -1,0 +1,875 @@
+{
+  "split_info": {
+    "train_hadm_ids": [
+      24181354,
+      25926192,
+      22942076,
+      20626031,
+      20297618,
+      20755971,
+      22585261,
+      24256866,
+      26352758,
+      23831430,
+      28335091,
+      27487226,
+      25864431,
+      23488445,
+      27488741,
+      29163082,
+      25020332,
+      28829452,
+      23559586,
+      20214994,
+      22797747,
+      27617929,
+      22580999,
+      28301173,
+      22733922,
+      28477357,
+      25135483,
+      24490144,
+      20044587,
+      29496232,
+      24997044,
+      21540783,
+      20429160,
+      20385771,
+      24912093,
+      26226543,
+      28003918,
+      28324362,
+      25933959,
+      23300884,
+      22954658,
+      21101111,
+      27984218,
+      22756440,
+      27993466,
+      23112364,
+      27154822,
+      25563031,
+      24597018,
+      29295881,
+      21759936,
+      29974575,
+      25177949,
+      20611640,
+      25239799,
+      24540843,
+      29842315,
+      27167814,
+      26134779,
+      26158160,
+      28998349,
+      21928381,
+      26321862,
+      27112038,
+      24698912,
+      28236161,
+      20790339,
+      25085565,
+      20854119,
+      29366372,
+      25809882,
+      25826145,
+      20291550,
+      29642388,
+      24357615,
+      22741225,
+      26013492,
+      29757856,
+      25129047,
+      29374560,
+      28909879,
+      20572787,
+      28258130,
+      25260176,
+      20764029,
+      26275841,
+      22539296,
+      26369609,
+      27882036,
+      29279905,
+      21457723,
+      27525946,
+      26703331,
+      28479513,
+      21255400,
+      27296885,
+      29483621,
+      22390287,
+      26090619,
+      26467376,
+      27417763,
+      27672872,
+      29026789,
+      25172300,
+      25384176,
+      27876215,
+      27553957,
+      29281842,
+      22205327,
+      22081550,
+      28710730,
+      25922998,
+      25696644,
+      22051341,
+      20285402,
+      22429197,
+      24470193,
+      28662225,
+      20321825,
+      23473524,
+      22987108,
+      22187210,
+      27703517,
+      27660781,
+      28613200,
+      28477280,
+      27562275,
+      27496788,
+      29462354,
+      22732862,
+      21599196,
+      26529390,
+      23688993,
+      27327816,
+      28984460,
+      27670224,
+      22607171,
+      22416954,
+      23143086,
+      23199774,
+      24096336,
+      26722126,
+      20900955,
+      22502504,
+      26173805,
+      27494880,
+      27504040,
+      25166559,
+      22896692,
+      21390688,
+      26332470,
+      25282382,
+      28697806,
+      20846853,
+      22380825,
+      23720373,
+      20282368,
+      28477649,
+      28676446,
+      25797028,
+      26549334,
+      28661809,
+      20611796,
+      21322534,
+      22589518,
+      21636229,
+      23514107,
+      20364112,
+      25103777,
+      22413744,
+      28196804,
+      22508257,
+      29600294,
+      26228185,
+      24980601,
+      26486158,
+      29780751,
+      23132022,
+      20199380,
+      26793610,
+      29488258,
+      24928679,
+      23819016,
+      20093566,
+      21476294,
+      29276678,
+      25508812,
+      22484749,
+      23052851,
+      27189241,
+      21791856,
+      22251969,
+      27259207,
+      27996267,
+      28506150,
+      27568122,
+      22196214,
+      22950920,
+      28295257,
+      29176490,
+      29820177,
+      22999601,
+      20457729,
+      26739864,
+      27962747,
+      29654498,
+      28778757,
+      27125816,
+      28889419,
+      25970245,
+      26924951,
+      26048429,
+      22342963,
+      23403708,
+      24294180,
+      24745425,
+      22168393
+    ],
+    "test_hadm_ids": [
+      23983182,
+      21606243,
+      24982426,
+      24547356,
+      27089790,
+      22595853,
+      22130791,
+      28019404,
+      24244087,
+      27411876,
+      24159665,
+      22675517,
+      20437651,
+      22059910,
+      25973915,
+      21027282,
+      20973395,
+      28166872,
+      24717014,
+      20338077,
+      22841357,
+      25742920,
+      29079034,
+      22326517,
+      22490490,
+      20192635,
+      29802992,
+      23721604,
+      24225421,
+      24656677,
+      27738145,
+      28872262,
+      29858644,
+      22995465,
+      28723315,
+      28887654,
+      25561728,
+      22228639,
+      28543425,
+      26706939,
+      24104168,
+      24885579,
+      24420677,
+      28157142,
+      21607814,
+      21133938,
+      25559382,
+      21039249,
+      21216581,
+      27505812,
+      23786647,
+      28861356,
+      21477991,
+      26842957,
+      29839885,
+      27708593,
+      23251352,
+      28108313
+    ],
+    "train_patients_count": 75,
+    "test_patients_count": 25,
+    "train_admissions_count": 217,
+    "test_admissions_count": 58
+  },
+  "feature_columns": [
+    "anchor_age",
+    "gender_male",
+    "ed_visit_flag",
+    "is_emergency_admit",
+    "early_lab_count",
+    "early_abnormal_lab_count",
+    "first_anion_gap",
+    "first_bicarbonate",
+    "first_bun",
+    "first_chloride",
+    "first_creatinine",
+    "first_glucose",
+    "first_hematocrit",
+    "first_hemoglobin",
+    "first_platelets",
+    "first_potassium",
+    "first_sodium",
+    "first_wbc",
+    "bun_creatinine_ratio",
+    "abnormal_lab_ratio"
+  ],
+  "tasks": {
+    "prolonged_los": {
+      "task_label": "Prolonged Hospital Stay (LOS >= 7 Days)",
+      "task_type": "classification",
+      "description": "Predicts whether an admission lasts >= 7 days using only first-24h baseline labs and admission characteristics.",
+      "positive_rate_train": 0.3364,
+      "positive_rate_test": 0.3276,
+      "best_model": "logistic_regression",
+      "models": {
+        "logistic_regression": {
+          "accuracy": 0.569,
+          "precision": 0.3929,
+          "recall": 0.5789,
+          "f1_score": 0.4681,
+          "roc_auc": 0.6397,
+          "ece": 0.1863,
+          "confusion_matrix": {
+            "labels": [
+              "Negative (0)",
+              "Positive (1)"
+            ],
+            "matrix": [
+              [
+                22,
+                17
+              ],
+              [
+                8,
+                11
+              ]
+            ]
+          },
+          "error_analysis": {
+            "true_negatives": 22,
+            "false_positives": 17,
+            "false_negatives": 8,
+            "true_positives": 11,
+            "false_positive_rate": 0.4359,
+            "false_negative_rate": 0.4211,
+            "mean_predicted_prob_positive": 0.563,
+            "mean_predicted_prob_negative": 0.4388
+          },
+          "cv_roc_auc": 0.6855,
+          "best_params": {
+            "clf__C": 0.5
+          }
+        },
+        "random_forest": {
+          "accuracy": 0.6379,
+          "precision": 0.4375,
+          "recall": 0.3684,
+          "f1_score": 0.4,
+          "roc_auc": 0.6316,
+          "ece": 0.1181,
+          "confusion_matrix": {
+            "labels": [
+              "Negative (0)",
+              "Positive (1)"
+            ],
+            "matrix": [
+              [
+                30,
+                9
+              ],
+              [
+                12,
+                7
+              ]
+            ]
+          },
+          "error_analysis": {
+            "true_negatives": 30,
+            "false_positives": 9,
+            "false_negatives": 12,
+            "true_positives": 7,
+            "false_positive_rate": 0.2308,
+            "false_negative_rate": 0.6316,
+            "mean_predicted_prob_positive": 0.4388,
+            "mean_predicted_prob_negative": 0.3718
+          },
+          "cv_roc_auc": 0.6356,
+          "best_params": {
+            "clf__max_depth": 7,
+            "clf__n_estimators": 100
+          }
+        },
+        "xgboost": {
+          "accuracy": 0.6724,
+          "precision": 0.5,
+          "recall": 0.5789,
+          "f1_score": 0.5366,
+          "roc_auc": 0.6127,
+          "ece": 0.2177,
+          "confusion_matrix": {
+            "labels": [
+              "Negative (0)",
+              "Positive (1)"
+            ],
+            "matrix": [
+              [
+                28,
+                11
+              ],
+              [
+                8,
+                11
+              ]
+            ]
+          },
+          "error_analysis": {
+            "true_negatives": 28,
+            "false_positives": 11,
+            "false_negatives": 8,
+            "true_positives": 11,
+            "false_positive_rate": 0.2821,
+            "false_negative_rate": 0.4211,
+            "mean_predicted_prob_positive": 0.5142,
+            "mean_predicted_prob_negative": 0.4084
+          },
+          "cv_roc_auc": 0.6043,
+          "best_params": {
+            "clf__learning_rate": 0.1,
+            "clf__max_depth": 3,
+            "clf__n_estimators": 80
+          }
+        }
+      }
+    },
+    "icu_admission": {
+      "task_label": "ICU Admission / Transfer Risk",
+      "task_type": "classification",
+      "description": "Predicts whether an admission involves an ICU stay using only first-24h baseline labs and admission characteristics.",
+      "positive_rate_train": 0.4378,
+      "positive_rate_test": 0.569,
+      "best_model": "xgboost",
+      "models": {
+        "logistic_regression": {
+          "accuracy": 0.7069,
+          "precision": 0.7353,
+          "recall": 0.7576,
+          "f1_score": 0.7463,
+          "roc_auc": 0.7176,
+          "ece": 0.1613,
+          "confusion_matrix": {
+            "labels": [
+              "Negative (0)",
+              "Positive (1)"
+            ],
+            "matrix": [
+              [
+                16,
+                9
+              ],
+              [
+                8,
+                25
+              ]
+            ]
+          },
+          "error_analysis": {
+            "true_negatives": 16,
+            "false_positives": 9,
+            "false_negatives": 8,
+            "true_positives": 25,
+            "false_positive_rate": 0.36,
+            "false_negative_rate": 0.2424,
+            "mean_predicted_prob_positive": 0.7077,
+            "mean_predicted_prob_negative": 0.4174
+          },
+          "cv_roc_auc": 0.8025,
+          "best_params": {
+            "clf__C": 2.0
+          }
+        },
+        "random_forest": {
+          "accuracy": 0.6897,
+          "precision": 0.6829,
+          "recall": 0.8485,
+          "f1_score": 0.7568,
+          "roc_auc": 0.823,
+          "ece": 0.1211,
+          "confusion_matrix": {
+            "labels": [
+              "Negative (0)",
+              "Positive (1)"
+            ],
+            "matrix": [
+              [
+                12,
+                13
+              ],
+              [
+                5,
+                28
+              ]
+            ]
+          },
+          "error_analysis": {
+            "true_negatives": 12,
+            "false_positives": 13,
+            "false_negatives": 5,
+            "true_positives": 28,
+            "false_positive_rate": 0.52,
+            "false_negative_rate": 0.1515,
+            "mean_predicted_prob_positive": 0.6197,
+            "mean_predicted_prob_negative": 0.4455
+          },
+          "cv_roc_auc": 0.7997,
+          "best_params": {
+            "clf__max_depth": 3,
+            "clf__n_estimators": 200
+          }
+        },
+        "xgboost": {
+          "accuracy": 0.7586,
+          "precision": 0.7714,
+          "recall": 0.8182,
+          "f1_score": 0.7941,
+          "roc_auc": 0.8255,
+          "ece": 0.0338,
+          "confusion_matrix": {
+            "labels": [
+              "Negative (0)",
+              "Positive (1)"
+            ],
+            "matrix": [
+              [
+                17,
+                8
+              ],
+              [
+                6,
+                27
+              ]
+            ]
+          },
+          "error_analysis": {
+            "true_negatives": 17,
+            "false_positives": 8,
+            "false_negatives": 6,
+            "true_positives": 27,
+            "false_positive_rate": 0.32,
+            "false_negative_rate": 0.1818,
+            "mean_predicted_prob_positive": 0.6869,
+            "mean_predicted_prob_negative": 0.4078
+          },
+          "cv_roc_auc": 0.7828,
+          "best_params": {
+            "clf__learning_rate": 0.05,
+            "clf__max_depth": 2,
+            "clf__n_estimators": 80
+          }
+        }
+      }
+    },
+    "los_days": {
+      "task_label": "Hospital Length of Stay (Days)",
+      "task_type": "regression",
+      "description": "Predicts continuous hospital length of stay in days from first-24h baseline labs and admission features.",
+      "best_model": "ridge_regression",
+      "models": {
+        "ridge_regression": {
+          "mae": 4.3117,
+          "rmse": 5.4147,
+          "r2": 0.0715
+        },
+        "random_forest": {
+          "mae": 4.5851,
+          "rmse": 5.5769,
+          "r2": 0.015
+        },
+        "xgboost": {
+          "mae": 4.5082,
+          "rmse": 5.6651,
+          "r2": -0.0164
+        }
+      }
+    }
+  },
+  "comparison_table": [
+    {
+      "task": "prolonged_los",
+      "task_label": "Prolonged Hospital Stay (LOS >= 7 Days)",
+      "task_type": "classification",
+      "model": "logistic_regression",
+      "accuracy": 0.569,
+      "precision": 0.3929,
+      "recall": 0.5789,
+      "f1_score": 0.4681,
+      "roc_auc": 0.6397,
+      "ece": 0.1863,
+      "confusion_matrix": {
+        "labels": [
+          "Negative (0)",
+          "Positive (1)"
+        ],
+        "matrix": [
+          [
+            22,
+            17
+          ],
+          [
+            8,
+            11
+          ]
+        ]
+      },
+      "error_analysis": {
+        "true_negatives": 22,
+        "false_positives": 17,
+        "false_negatives": 8,
+        "true_positives": 11,
+        "false_positive_rate": 0.4359,
+        "false_negative_rate": 0.4211,
+        "mean_predicted_prob_positive": 0.563,
+        "mean_predicted_prob_negative": 0.4388
+      },
+      "cv_roc_auc": 0.6855,
+      "best_params": {
+        "clf__C": 0.5
+      }
+    },
+    {
+      "task": "prolonged_los",
+      "task_label": "Prolonged Hospital Stay (LOS >= 7 Days)",
+      "task_type": "classification",
+      "model": "random_forest",
+      "accuracy": 0.6379,
+      "precision": 0.4375,
+      "recall": 0.3684,
+      "f1_score": 0.4,
+      "roc_auc": 0.6316,
+      "ece": 0.1181,
+      "confusion_matrix": {
+        "labels": [
+          "Negative (0)",
+          "Positive (1)"
+        ],
+        "matrix": [
+          [
+            30,
+            9
+          ],
+          [
+            12,
+            7
+          ]
+        ]
+      },
+      "error_analysis": {
+        "true_negatives": 30,
+        "false_positives": 9,
+        "false_negatives": 12,
+        "true_positives": 7,
+        "false_positive_rate": 0.2308,
+        "false_negative_rate": 0.6316,
+        "mean_predicted_prob_positive": 0.4388,
+        "mean_predicted_prob_negative": 0.3718
+      },
+      "cv_roc_auc": 0.6356,
+      "best_params": {
+        "clf__max_depth": 7,
+        "clf__n_estimators": 100
+      }
+    },
+    {
+      "task": "prolonged_los",
+      "task_label": "Prolonged Hospital Stay (LOS >= 7 Days)",
+      "task_type": "classification",
+      "model": "xgboost",
+      "accuracy": 0.6724,
+      "precision": 0.5,
+      "recall": 0.5789,
+      "f1_score": 0.5366,
+      "roc_auc": 0.6127,
+      "ece": 0.2177,
+      "confusion_matrix": {
+        "labels": [
+          "Negative (0)",
+          "Positive (1)"
+        ],
+        "matrix": [
+          [
+            28,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ]
+      },
+      "error_analysis": {
+        "true_negatives": 28,
+        "false_positives": 11,
+        "false_negatives": 8,
+        "true_positives": 11,
+        "false_positive_rate": 0.2821,
+        "false_negative_rate": 0.4211,
+        "mean_predicted_prob_positive": 0.5142,
+        "mean_predicted_prob_negative": 0.4084
+      },
+      "cv_roc_auc": 0.6043,
+      "best_params": {
+        "clf__learning_rate": 0.1,
+        "clf__max_depth": 3,
+        "clf__n_estimators": 80
+      }
+    },
+    {
+      "task": "icu_admission",
+      "task_label": "ICU Admission / Transfer Risk",
+      "task_type": "classification",
+      "model": "logistic_regression",
+      "accuracy": 0.7069,
+      "precision": 0.7353,
+      "recall": 0.7576,
+      "f1_score": 0.7463,
+      "roc_auc": 0.7176,
+      "ece": 0.1613,
+      "confusion_matrix": {
+        "labels": [
+          "Negative (0)",
+          "Positive (1)"
+        ],
+        "matrix": [
+          [
+            16,
+            9
+          ],
+          [
+            8,
+            25
+          ]
+        ]
+      },
+      "error_analysis": {
+        "true_negatives": 16,
+        "false_positives": 9,
+        "false_negatives": 8,
+        "true_positives": 25,
+        "false_positive_rate": 0.36,
+        "false_negative_rate": 0.2424,
+        "mean_predicted_prob_positive": 0.7077,
+        "mean_predicted_prob_negative": 0.4174
+      },
+      "cv_roc_auc": 0.8025,
+      "best_params": {
+        "clf__C": 2.0
+      }
+    },
+    {
+      "task": "icu_admission",
+      "task_label": "ICU Admission / Transfer Risk",
+      "task_type": "classification",
+      "model": "random_forest",
+      "accuracy": 0.6897,
+      "precision": 0.6829,
+      "recall": 0.8485,
+      "f1_score": 0.7568,
+      "roc_auc": 0.823,
+      "ece": 0.1211,
+      "confusion_matrix": {
+        "labels": [
+          "Negative (0)",
+          "Positive (1)"
+        ],
+        "matrix": [
+          [
+            12,
+            13
+          ],
+          [
+            5,
+            28
+          ]
+        ]
+      },
+      "error_analysis": {
+        "true_negatives": 12,
+        "false_positives": 13,
+        "false_negatives": 5,
+        "true_positives": 28,
+        "false_positive_rate": 0.52,
+        "false_negative_rate": 0.1515,
+        "mean_predicted_prob_positive": 0.6197,
+        "mean_predicted_prob_negative": 0.4455
+      },
+      "cv_roc_auc": 0.7997,
+      "best_params": {
+        "clf__max_depth": 3,
+        "clf__n_estimators": 200
+      }
+    },
+    {
+      "task": "icu_admission",
+      "task_label": "ICU Admission / Transfer Risk",
+      "task_type": "classification",
+      "model": "xgboost",
+      "accuracy": 0.7586,
+      "precision": 0.7714,
+      "recall": 0.8182,
+      "f1_score": 0.7941,
+      "roc_auc": 0.8255,
+      "ece": 0.0338,
+      "confusion_matrix": {
+        "labels": [
+          "Negative (0)",
+          "Positive (1)"
+        ],
+        "matrix": [
+          [
+            17,
+            8
+          ],
+          [
+            6,
+            27
+          ]
+        ]
+      },
+      "error_analysis": {
+        "true_negatives": 17,
+        "false_positives": 8,
+        "false_negatives": 6,
+        "true_positives": 27,
+        "false_positive_rate": 0.32,
+        "false_negative_rate": 0.1818,
+        "mean_predicted_prob_positive": 0.6869,
+        "mean_predicted_prob_negative": 0.4078
+      },
+      "cv_roc_auc": 0.7828,
+      "best_params": {
+        "clf__learning_rate": 0.05,
+        "clf__max_depth": 2,
+        "clf__n_estimators": 80
+      }
+    },
+    {
+      "task": "los_days",
+      "task_label": "Hospital Length of Stay (Days)",
+      "task_type": "regression",
+      "model": "ridge_regression",
+      "mae": 4.3117,
+      "rmse": 5.4147,
+      "r2": 0.0715
+    },
+    {
+      "task": "los_days",
+      "task_label": "Hospital Length of Stay (Days)",
+      "task_type": "regression",
+      "model": "random_forest",
+      "mae": 4.5851,
+      "rmse": 5.5769,
+      "r2": 0.015
+    },
+    {
+      "task": "los_days",
+      "task_label": "Hospital Length of Stay (Days)",
+      "task_type": "regression",
+      "model": "xgboost",
+      "mae": 4.5082,
+      "rmse": 5.6651,
+      "r2": -0.0164
+    }
+  ]
+}
